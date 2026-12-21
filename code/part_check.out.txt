@@ -1,0 +1,16 @@
+Octonions:
+  S = Im H              : part = True, dim N(S,S) = 4  (expected True, 4)
+  random S #0           : part = False, dim N(S,S) = 1  (expected False, 1)
+  random S #1           : part = False, dim N(S,S) = 1  (expected False, 1)
+  random S #2           : part = False, dim N(S,S) = 1  (expected False, 1)
+Okubo algebra, octonion product of an idempotent X:
+  X = diag(2,-1,-1), S = Im Q_X : part = True, dim N(S,S) = 4  (expected True, 4)
+  X = diag(2,-1,-1), random 3-dim S in F_X #0: part = False, dim N(S,S) = 1  (expected False, 1)
+  X = diag(2,-1,-1), random 3-dim S in F_X #1: part = False, dim N(S,S) = 1  (expected False, 1)
+  random X = 3P - I, S = Im Q_X : part = True, dim N(S,S) = 4  (expected True, 4)
+  random X = 3P - I, random 3-dim S in F_X #0: part = False, dim N(S,S) = 1  (expected False, 1)
+  random X = 3P - I, random 3-dim S in F_X #1: part = False, dim N(S,S) = 1  (expected False, 1)
+E8: 240 roots; orthogonal to A2: 72; A2 roots: 6
+  multiplicities of the weights of 3   : [27, 27, 27]  (expected 27 each)
+  multiplicities of the weights of 3bar: [27, 27, 27]  (expected 27 each)
+  so the 27 of E6 occurs 3 times
