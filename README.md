@@ -5,22 +5,18 @@ Version 2 of Preprints 202602.0023 (version 1 was titled *SU(n) Holonomy Deviati
 
 ## Abstract
 
-Levi-Civita transport around a loop deviates from the identity by at most the curvature flux through a spanning
-disc; on a Calabi–Yau manifold with holonomy in SU(n) it has complex determinant one, Kähler type never removes the
-first-order deviation, and on the Eguchi–Hanson space every small loop deviates. We then prove the algebra of
-T. P. Singh's parent geometry for gravity and the gauge forces. Space and the inner directions part exactly when the
-brackets stop mattering on space, which is his step 6 in exact form, and exactly at the zeros of an associator
-energy, which gives a law for his step 7. For an Okubo idempotent, space is the three directions commuting with it
-and the four frame directions are inner. The idempotents form CP², whose metric from the algebra solves Einstein's
-equations with Λ = 2 and admits no Lorentzian form; E₈ is the smallest home of the two exceptional derivation
-algebras, and each of its three copies of the 27 of E₆ contains one Standard Model family.
+We prove that Levi-Civita transport around a loop deviates from the identity by at most the curvature flux through a
+spanning disc, that on a Calabi–Yau manifold with holonomy in SU(n) the deviation has complex determinant one and
+Kähler type never removes its first-order part, and that every small loop on the Eguchi–Hanson space deviates. We then
+prove the algebra of T. P. Singh's parent geometry: space and the inner directions part exactly when the brackets stop
+mattering on space, exactly at the zeros of an associator energy; the Okubo idempotents form CP², whose algebraic
+metric is Einstein with Λ = 2 and admits no Lorentzian form; and each of the three copies of the 27 of E₆ in E₈
+contains one Standard Model family.
 
 ## Contents
 
 | Path | What it is |
 |---|---|
-| `paper/Holonomy-Deviations-from-Calabi-Yau-Manifolds-to-Octonions.pdf` | the paper (39 pages) |
-| `paper/main.tex` | its LaTeX source (single file, builds with pdflatex) |
 | `code/` | independent numerical and symbolic checks (Appendix D of the paper), each with its output `*.out.txt` |
 
 The scripts need Python 3 with numpy (and sympy for the two Eguchi–Hanson scripts):
