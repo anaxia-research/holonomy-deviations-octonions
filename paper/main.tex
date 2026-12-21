@@ -11,7 +11,7 @@
 \usetikzlibrary{arrows.meta,positioning}
 \usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
 \usepackage[nameinlink]{cleveref}
-\hypersetup{pdftitle={Holonomy Deviations on Calabi-Yau Manifolds and an Octonionic Parent Geometry},pdfauthor={Deep Bhattacharjee, Soumendra Nath Thakur, Shounak Bhattacharya, Priyanka Samal}}
+\hypersetup{pdftitle={Holonomy Deviations on Calabi-Yau Manifolds and the Algebra of an Octonionic Parent Geometry},pdfauthor={Deep Bhattacharjee, Soumendra Nath Thakur, Shounak Bhattacharya, Priyanka Samal}}
 
 \numberwithin{equation}{section}
 \theoremstyle{plain}
@@ -71,7 +71,7 @@
 
 \begin{document}
 
-\title{Holonomy Deviations on Calabi--Yau Manifolds and an Octonionic Parent Geometry}
+\title[Holonomy Deviations and an Octonionic Parent Geometry]{Holonomy Deviations on Calabi--Yau Manifolds and the Algebra of an Octonionic Parent Geometry}
 
 \author[D. Bhattacharjee]{Deep Bhattacharjee}
 \address{Electro-Gravitational Space Propulsion Laboratory (EGSPL)}
@@ -97,7 +97,7 @@
 \keywords{holonomy deviation; Calabi--Yau manifolds; octonions}
 
 \begin{abstract}
-Levi-Civita transport around a loop on a Calabi--Yau manifold deviates from the identity by at most the curvature flux through a spanning surface, with nonpositive real trace; Kähler type never removes the first-order deviation, and on the Eguchi--Hanson space every small loop deviates. We then prove every algebraic step of T.~P.~Singh's parent geometry for gravity and the gauge forces: the split of octonionic turns into spin-$\tfrac12$ turns of space and inner turns, the loci where brackets stop mattering, the Okubo frame $\CP^2$ with no Lorentzian metric, and $E_8$ as the smallest home of the two exceptional derivation algebras, with $E_6$ commuting with the geometric $\SU(3)$. We also answer his open question on the chosen idempotent: in the octonion algebra it defines, the four frame directions associate with an inner direction $b$ only on the plane spanned by the unit and $b$, so the choice alone does not separate space from the inner directions.
+Levi-Civita transport around a loop deviates from the identity by at most the curvature flux through a spanning disc; on a Calabi--Yau manifold with holonomy in $\SU(n)$ it has complex determinant one, Kähler type never removes the first-order deviation, and on the Eguchi--Hanson space every small loop deviates. We then prove the algebraic statements underlying T.~P.~Singh's parent geometry for gravity and the gauge forces: the split of octonionic turns into spin-$\tfrac12$ turns of space and inner turns, the loci where brackets stop mattering, the Okubo frame $\CP^2$ with no Lorentzian metric, and $E_8$ as the smallest home of the two exceptional derivation algebras, with $E_6$ commuting with the geometric $\SU(3)$. We also answer an algebraic form of his open question on the chosen idempotent: in the octonion algebra it defines, the four frame directions associate with an inner direction $b$ only on the plane spanned by the unit and $b$, so with the frame as space the choice alone does not separate space from the inner directions.
 \end{abstract}
 
 \maketitle
@@ -117,22 +117,22 @@ The first version of this paper \cite{BhattacharjeeV1} introduced the \emph{devi
 \[
 \Delta_\gamma=\tau_\gamma-\Id ,
 \]
-where $\tau_\gamma$ is Levi-Civita transport around a loop $\gamma$, and studied it on Calabi--Yau manifolds of complex dimension one to four. The present version keeps every section of the first one, proves each of its statements in full, and corrects six of them (see \cref{rem:corrections}). It then adds a second part, which answers the mathematical questions raised by T.~P.~Singh's account of a ``parent geometry'' for gravity and the gauge forces \cite{Singh2026}.
+where $\tau_\gamma$ is Levi-Civita transport around a loop $\gamma$, and studied it on Calabi--Yau manifolds of complex dimension one to four. The present version keeps every section of the first one, proves each of its theorems in full, and corrects six of them (see \cref{rem:corrections}). It then adds a second part, which answers the mathematical questions raised by T.~P.~Singh's account of a ``parent geometry'' for gravity and the gauge forces \cite{Singh2026}.
 
 \subsection{Riemann meets Ehresmann}
-Singh's note \cite{Singh2026} starts from the observation that gravity and the gauge forces share one plot. In both, something is carried around a loop by a connection, and the change is curvature. They differ only in glue. Riemann's frames are soldered to spacetime: the arrow points along a direction in which one can walk. Ehresmann's frames are not: a quark's colour also points somewhere, but one cannot walk towards red. Singh asks whether both could descend from one parent, built on the octonions and the exceptional Lie algebras, and lists the steps of the argument with their standing. The steps he labels as known algebra, proven, or conjectured are mathematical statements, and this paper proves each of them in a precise form. The remaining step, a single dynamical law, is a physical postulate. We state it as a named condition (\cref{cond:S}) and prove exactly what follows from it.
+Singh's note \cite{Singh2026} starts from the observation that gravity and the gauge forces share one plot. In both, something is carried around a loop by a connection, and the change is curvature. They differ only in glue. Riemann's frames are soldered to spacetime: the arrow points along a direction in which one can walk. Ehresmann's frames are not: a quark's colour also points somewhere, but one cannot walk towards red. Singh asks whether both could descend from one parent, built on the octonions and the exceptional Lie algebras, and lists the steps of the argument with their standing. The steps he labels as proven or as known algebra are mathematical statements, and this paper proves each of them in a precise form. For the conjectured step~6 it proves where the brackets stop mattering (\cref{thm:locus,cor:collapse}) and shows that, in the octonion algebra defined by the chosen idempotent and with the frame as space, the choice alone does not make them stop mattering (\cref{thm:Xsep}). The premises of steps~1 and~2, the motivation of step~4 and the dynamical law of step~7 are not mathematical statements; we state the law as a named condition (\cref{cond:S}) and prove exactly what follows from it.
 
-Holonomy deviation is the natural meeting point. A Calabi--Yau threefold has holonomy $\SU(3)$, and $\SU(3)$ is exactly the group of octonionic symmetries fixing one imaginary direction (\cref{thm:su3}). A K3 surface has holonomy $\Sp(1)$, and this $\Sp(1)$ is exactly Singh's group of inner turns (\cref{thm:K3inner}). So the deviation operators of CY2 and CY3 are, quite literally, the Ehresmann-type and colour-type turns of Singh's picture.
+Holonomy deviation is the natural meeting point. A Calabi--Yau threefold has holonomy $\SU(3)$, and $\SU(3)$ is exactly the group of octonionic symmetries fixing one imaginary direction (\cref{thm:su3}). A K3 surface has holonomy $\Sp(1)$, and this $\Sp(1)$ is exactly Singh's group of inner turns (\cref{thm:K3inner}). So, after the identifications of \cref{thm:K3inner,thm:CY3G2}, the deviation operators of CY2 and CY3 are the inner (Ehresmann-type) turns and the colour turns of Singh's picture.
 
 \subsection{Main results}
 We collect the principal theorems. Throughout, $(M,g)$ is a connected Riemannian manifold and $\tau_\gamma$ is Levi-Civita transport around a loop $\gamma$ based at $p$.
 
 \begin{maintheorem}[Flux bound, \cref{thm:variation,cor:flux}]\label{mt:flux}
-If $\gamma$ bounds a piecewise smooth disc $\Sigma$, then $\|\Delta_\gamma\|\le\int_\Sigma\|R\|\,dA$, where $\|R\|$ is the operator norm of the curvature on unit bivectors. Moreover $\tau_\gamma$ is the ordered exponential of the transported curvature over $\Sigma$.
+If $\gamma$ bounds an embedded piecewise smooth disc $\Sigma$, then $\|\Delta_\gamma\|\le\int_\Sigma\|R\|\,dA$, where $\|R\|$ is the operator norm of the curvature on unit bivectors. Moreover $\tau_\gamma$ is the ordered exponential of the transported curvature over $\Sigma$.
 \end{maintheorem}
 
 \begin{maintheorem}[Calabi--Yau constraints, \cref{thm:trace,thm:typeKahler,thm:ricciflat}]\label{mt:cy}
-On a Calabi--Yau $n$-fold, every $\Delta_\gamma$ commutes with $J$, satisfies $\det_\C(\Id+\Delta_\gamma)=1$ and $\Tr_\R\Delta_\gamma\le0$, with equality only when $\Delta_\gamma=0$. The first-order deviation of a small loop depends only on the $J$-invariant part of its area bivector, and that part has norm at least $1/\sqrt2$ of the whole, so Kähler type never removes the first-order term.
+On a Calabi--Yau $n$-fold with $\Hol\subseteq\SU(n)$, every $\Delta_\gamma$ commutes with $J$ and satisfies $\det_\C(\Id+\Delta_\gamma)=1$; as on every Riemannian manifold, $\Tr_\R\Delta_\gamma\le0$, with equality only when $\Delta_\gamma=0$. The first-order deviation of a small loop depends only on the $J$-invariant part of its area bivector, and that part has norm at least $1/\sqrt2$ of the whole, so Kähler type never removes the first-order term.
 \end{maintheorem}
 
 \begin{maintheorem}[Eguchi--Hanson, \cref{thm:EH}]\label{mt:EH}
@@ -140,7 +140,7 @@ On the Eguchi--Hanson space with parameter $a$, a small loop of area $\varepsilo
 \end{maintheorem}
 
 \begin{maintheorem}[Octonionic split, \cref{thm:split,cor:spin}]\label{mt:split}
-The automorphisms of the octonions preserving a quaternion subalgebra $\HH$ form $\SO(4)=(\Sp(1)\times\Sp(1))/\{\pm1\}$, acting by $a+b\ell\mapsto pa\bar p+(qb\bar p)\ell$. The inner turns $(1,q)$ fix $\HH$ and rotate the four extra directions. No turn moves space while fixing the extra directions, and the extra directions carry the spin-$\tfrac12$ representation of the turns of space.
+The automorphisms of the octonions preserving a quaternion subalgebra $\HH$ form $\SO(4)=(\Sp(1)\times\Sp(1))/\{\pm1\}$, acting by $a+b\ell\mapsto pa\bar p+(qb\bar p)\ell$. The inner turns $(1,q)$ fix $\HH$ and rotate the four extra directions. No turn moves space while fixing the extra directions, and the extra directions carry the spin-$\tfrac12$ representation of the turns of space $\{\varphi_{p,1}\}$; the other lift $\{\varphi_{p,p}\}$ of $\SO(3)$, which fixes $\ell$, acts on them with spin $0\oplus1$.
 \end{maintheorem}
 
 \begin{maintheorem}[Where brackets stop mattering, \cref{thm:locus,cor:collapse}]\label{mt:locus}
@@ -173,7 +173,7 @@ In the octonion algebra defined by an Okubo idempotent $X$, the four frame direc
 \begin{remark}[What changed from the first version]\label{rem:corrections}
 Six statements of the first version are corrected here, each by a theorem with full proof.
 \begin{enumerate}[label=(\roman*),leftmargin=2em]
-\item The first version stated $\Tr\Delta=0$ to all orders on a Calabi--Yau manifold. The correct invariant statements are $\det_\C\tau_\gamma=1$ and $\Tr_\R\Delta_\gamma\le0$ with equality only for $\Delta_\gamma=0$ (\cref{thm:trace}).\footnote{The trace of an element of $\su(n)$ vanishes, but $\Delta_\gamma$ is a group element minus the identity, not a Lie algebra element. For a rotation by angles $\theta_1,\dots,\theta_n$ in $n$ complex lines, $\Tr_\R\Delta=2\sum_j(\cos\theta_j-1)$, which is negative as soon as one angle is nonzero.}
+\item The first version stated $\Tr\Delta=0$ to all orders on a Calabi--Yau manifold. The correct invariant statements are $\det_\C\tau_\gamma=1$ and $\Tr_\R\Delta_\gamma\le0$ with equality only for $\Delta_\gamma=0$ (\cref{thm:trace}); the inequality holds for the holonomy of every Riemannian metric.\footnote{The trace of an element of $\su(n)$ vanishes, but $\Delta_\gamma$ is a group element minus the identity, not a Lie algebra element. For a rotation by angles $\theta_1,\dots,\theta_n$ in $n$ complex lines, $\Tr_\R\Delta=2\sum_j(\cos\theta_j-1)$, which is negative as soon as one angle is nonzero.}
 \item It stated that a loop in a ``holomorphic 2-plane'' has no $(1,1)$ area component, so its first-order deviation vanishes. No nonzero real 2-plane has vanishing $(1,1)$ component, and the $(1,1)$ part always carries at least half of the squared area (\cref{lem:Jinv}).
 \item It stated that hyperkähler symmetry cancels the first-order deviation for natural loop families on CY2. On the Eguchi--Hanson space every small loop deviates at first order (\cref{thm:EH}); the cancellation happens only for loops whose anti-Kähler area part lies in the kernel of the Weyl operator (\cref{thm:HK}).
 \item It gave $\int_\Sigma\|R\|<\log2$ as a convergence criterion for the Dyson series. The Dyson series converges for every loop; the Magnus series converges when $\int_0^1\|A\|\,dt<\pi$ \cite{MoanNiesen2008} (\cref{prop:series}).
@@ -373,7 +373,7 @@ Transport maps are isometries, so $\|\tau_s\|=\|P_s(t)\|=1$ and $\|d\tau_s/ds\|\
 \end{proof}
 
 \begin{remark}
-The bound needs no smallness assumption and no convergence criterion, because transport is an isometry. It is sharp to first order: for a small loop the two sides agree up to a factor that depends only on the direction of $R(A,B)$ in $\so(T_pM)$ (compare \cref{thm:small}). Any two spanning discs give upper bounds, and their minimum is a geometric quantity: the least curvature flux needed to fill $\gamma$.
+The bound needs no smallness assumption and no convergence criterion, because transport is an isometry. It is sharp to first order: for the small loop of \cref{thm:small} the ratio of the two sides tends to $\|R_p(A,B)\|/\|R_p\|$, which equals $1$ when the plane of $A,B$ maximises $\|R_p\|$. Every spanning disc gives an upper bound, and their infimum is a geometric quantity: the least curvature flux needed to fill $\gamma$.
 \end{remark}
 
 \begin{figure}[htbp]
@@ -403,11 +403,11 @@ Use $F(s,t)$ that contracts the parallelogram onto $p$ through the parallelogram
 The first-order deviation $\Delta^{(1)}=-\varepsilon^2R(A,B)=-\varepsilon^2\mathcal R(A\wedge B)$ depends only on the oriented area bivector, not on the parametrisation of the loop. This is what makes type decompositions decisive in \cref{sec:CY}.
 
 \subsection{Second order and commutators}
-Expanding further, for a loop of size $\varepsilon$ around $p$,
+Expanding further (we state this expansion without proof), for a loop of size $\varepsilon$ around $p$,
 \[
-\tau_\gamma=\Id-\tfrac12R_{\mu\nu}\mathcal A^{\mu\nu}+\tfrac18R_{\mu\nu}R_{\rho\sigma}\mathcal A^{\mu\nu}\mathcal A^{\rho\sigma}-\tfrac1{12}[R_{\mu\nu},R_{\rho\sigma}]\mathcal A^{\mu\nu\rho\sigma}+O(\varepsilon^5),
+\tau_\gamma=\Id-\tfrac12R_{\mu\nu}\mathcal A^{\mu\nu}+\tfrac18R_{\mu\nu}R_{\rho\sigma}\mathcal A^{\mu\nu}\mathcal A^{\rho\sigma}-\tfrac1{12}[R_{\mu\nu},R_{\rho\sigma}]\mathcal A^{\mu\nu\rho\sigma}+\mathcal D+O(\varepsilon^5),
 \]
-where $R_{\mu\nu}$ is the endomorphism $R(\partial_\mu,\partial_\nu)$ at $p$, $\mathcal A^{\mu\nu}=\oint x^\mu dx^\nu$ and $\mathcal A^{\mu\nu\rho\sigma}$ is a fourth-order area moment; terms with $\nabla R$ also enter at order $\varepsilon^3$ and are omitted from the display. The commutator terms record the non-abelian character of the connection. When the curvature operators along $\Sigma$ commute, the expansion is an ordinary exponential; this happens on flat tori and on products of surfaces.
+where $R_{\mu\nu}$ is the endomorphism $R(\partial_\mu,\partial_\nu)$ at $p$, $\mathcal A^{\mu\nu}=\oint x^\mu dx^\nu$ and $\mathcal A^{\mu\nu\rho\sigma}$ is a fourth-order area moment; terms with $\nabla R$ also enter at order $\varepsilon^3$ and are collected in $\mathcal D$. The commutator terms record the non-abelian character of the connection. When the curvature operators along $\Sigma$ commute, the expansion is an ordinary exponential; this happens on flat tori and on products of surfaces.
 
 \subsection{Series representations}
 \begin{proposition}\label{prop:series}
@@ -494,7 +494,7 @@ The first version reasoned that a loop in the plane of two holomorphic coordinat
 \label{fig:kahlertype}
 \end{figure}
 
-\subsection{Ricci-flatness and $\su(n)$}
+\subsection{Ricci-flatness and \texorpdfstring{$\su(n)$}{su(n)}}
 \begin{theorem}\label{thm:ricciflat}
 On a Kähler manifold, $\tr_\C R(X,Y)=-i\,\rho(X,Y)$ for all $X,Y$, where $\rho(X,Y)=\Ric(JX,Y)$ is the Ricci form. Hence $\Ric=0$ if and only if $R(X,Y)\in\su(T_pM,J)$ for all $X,Y$, and then also $\sum_{j=1}^n\mathcal R(e_j\wedge Je_j)=0$ for any unitary frame $e_1,Je_1,\dots,e_n,Je_n$.
 \end{theorem}
@@ -620,7 +620,7 @@ By \cref{thm:HK}, $(A\wedge B)_{\mathrm W}=\tfrac12\sum_ix_i\eta_i$ and $\sum x_
 \end{proof}
 
 \begin{remark}
-The deviation decays like $r^{-6}$, the rate at which the Eguchi--Hanson space approaches the flat cone $\C^2/\{\pm1\}$, and is largest on the central $\CP^1$ at $r=a$, where it equals $4\varepsilon^2/a^2$ for the radial--fibre planes. The angle $\theta$ of \cref{thm:trace} for such a loop is $\theta\approx4\varepsilon^2a^4/r^6$.
+The deviation decays like $r^{-6}$, the decay rate of the curvature of the Eguchi--Hanson space, whose metric approaches the flat cone $\C^2/\{\pm1\}$ at the rate $r^{-4}$, and is largest on the central $\CP^1$ at $r=a$, where it equals $4\varepsilon^2/a^2$ for the radial--fibre planes. The angle $\theta$ of \cref{thm:trace} for such a loop is $\theta\approx4\varepsilon^2a^4/r^6$.
 \end{remark}
 
 \begin{figure}[htbp]
@@ -679,7 +679,7 @@ Thus $\Delta_\gamma=\exp(-2\pi K)-\Id$ with $K=(\nabla\xi)_p$ skew, and $\Delta_
 \end{figure}
 
 \subsection{Numerical methods}
-Donaldson's algorithm proceeds as follows: choose an ample $L$ and $k$; compute a basis of $H^0(M,L^k)$; start from an initial Hermitian matrix; iterate the balancing map built from the Bergman kernel; increase $k$. Machine-learning approximations of Ricci-flat metrics follow the same pattern with a neural-network ansatz \cite{Donaldson2009}. Given metric data, transport is computed by discretising $\gamma$ into segments of length $h$ and multiplying segment propagators. If $A$ is Lipschitz and one uses the midpoint exponential $\prod_k\exp(-hA(t_k+h/2))$, the error is $O(h^2)$, and Runge--Kutta of order $q$ gives $O(h^q)$. The total error obeys
+Donaldson's algorithm proceeds as follows: choose an ample $L$ and $k$; compute a basis of $H^0(M,L^k)$; start from an initial Hermitian matrix; iterate the balancing map built from the Bergman kernel; increase $k$. Machine-learning approximations of Ricci-flat metrics follow the same pattern with a neural-network ansatz. Given metric data, transport is computed by discretising $\gamma$ into segments of length $h$ and multiplying segment propagators. If $A$ is $C^2$ and one uses the midpoint exponential $\prod_k\exp(-hA(t_k+h/2))$, the error is $O(h^2)$, and Runge--Kutta of order $q$ gives $O(h^q)$ for $A$ of class $C^q$. The total error obeys
 \[
 \|\tau^{\mathrm{exact}}_\gamma-\tau^{\mathrm{num}}_\gamma\|\le C_1\epsilon_{\mathrm{metric}}+C_2h^q,
 \]
@@ -728,7 +728,7 @@ In compactifications the supersymmetry parameters are these parallel spinors. A 
 \section{Connections on principal bundles and Cartan's bridge}\label{sec:ehresmann}
 
 \subsection{Ehresmann connections}
-Let $\pi:P\to M$ be a principal bundle with structure group $G$ and Lie algebra $\fg$. An \emph{Ehresmann connection} is a $G$-equivariant splitting $TP=\mathcal V\oplus\mathcal H$ into the vertical bundle and a horizontal complement, equivalently a $\fg$-valued 1-form $\theta$ with $R_g^*\theta=\mathrm{Ad}_{g^{-1}}\theta$ that reproduces the generators of the action \cite{KobayashiNomizu1963}. Horizontal lifts of curves give parallel transport, and loops at $p$ give the holonomy group $\Hol_u(\theta)\subseteq G$ at a point $u$ over $p$. The curvature is $\Theta=d\theta+\tfrac12[\theta,\theta]$, and \cref{thm:AS,thm:variation,cor:flux} hold verbatim with $R$ replaced by $\Theta$ and the operator norm replaced by any $\mathrm{Ad}$-invariant norm on $\fg$. The \emph{deviation} of a loop is $\Delta_\gamma=\rho(\tau_\gamma)-\Id$ in any representation $\rho$; for the gauge groups of the Standard Model it is the Wilson loop minus the identity. The Aharonov--Bohm effect \cite{AharonovBohm1959} is the case $G=\U(1)$ with flat connection, and Yang--Mills theory \cite{YangMills1954} is the dynamics of a connection with compact $G$.
+Let $\pi:P\to M$ be a principal bundle with structure group $G$ and Lie algebra $\fg$. An \emph{Ehresmann connection} is a $G$-equivariant splitting $TP=\mathcal V\oplus\mathcal H$ into the vertical bundle and a horizontal complement, equivalently a $\fg$-valued 1-form $\theta$ with $R_g^*\theta=\mathrm{Ad}_{g^{-1}}\theta$ that reproduces the generators of the action \cite{KobayashiNomizu1963}. Horizontal lifts of curves give parallel transport, and loops at $p$ give the holonomy group $\Hol_u(\theta)\subseteq G$ at a point $u$ over $p$. The curvature is $\Theta=d\theta+\tfrac12[\theta,\theta]$, and \cref{thm:AS,thm:variation,cor:flux} hold verbatim with $R$ replaced by $\Theta$ for the deviation in a unitary representation $\rho$, with $\|R\|$ replaced by the operator norm of $\rho_*\Theta$. The \emph{deviation} of a loop is $\Delta_\gamma=\rho(\tau_\gamma)-\Id$ in any representation $\rho$; for the gauge groups of the Standard Model it is the Wilson loop minus the identity. The Aharonov--Bohm effect \cite{AharonovBohm1959} is the case $G=\U(1)$ with flat connection, and Yang--Mills theory \cite{YangMills1954} is the dynamics of a connection with compact $G$.
 
 \subsection{Soldering}
 A connection on the frame bundle of $M$ comes with more structure than an arbitrary Ehresmann connection: the frame bundle carries the tautological $\R^m$-valued \emph{soldering form} $\vartheta_u(\xi)=u^{-1}(d\pi\,\xi)$, which identifies horizontal directions with tangent directions of $M$. This is the precise sense in which Riemann's frames are glued to spacetime and Ehresmann's are not: a principal bundle $P$ with group $G$ admits a soldering form exactly when $G$ acts on a vector space $V$ of dimension $\dim M$ and $TM\cong P\times_GV$.
@@ -854,7 +854,7 @@ which is $\varphi_{p,q}$ with $q=q_0p$.
 Restriction to $\Imag\HH$ is a surjection $K_{\HH}\to\SO(3)$ whose kernel is the group of \emph{inner turns} $\{\varphi_{1,q}\}\cong\Sp(1)$, which fixes $\HH$ pointwise and acts on $\HH\ell$ by $b\ell\mapsto(qb)\ell$. Moreover:
 \begin{enumerate}[label=(\alph*)]
 \item the only element of $K_{\HH}$ fixing $\HH\ell$ pointwise is the identity, so no turn of space can be made without turning the four extra directions;
-\item the \emph{turns of space} $\{\varphi_{p,1}\}\cong\Sp(1)$ map onto $\SO(3)$ with kernel $\{\varphi_{\pm1,1}\}$, and $\varphi_{-1,1}$ acts as $-\Id$ on $\HH\ell$: the extra directions carry the spin-$\tfrac12$ representation $b\mapsto b\bar p$ of $\Sp(1)=\mathrm{Spin}(3)$.
+\item the \emph{turns of space} $\{\varphi_{p,1}\}\cong\Sp(1)$ map onto $\SO(3)$ with kernel $\{\varphi_{\pm1,1}\}$, and $\varphi_{-1,1}$ acts as $-\Id$ on $\HH\ell$: the extra directions carry the spin-$\tfrac12$ representation $b\mapsto b\bar p$ of $\Sp(1)=\mathrm{Spin}(3)$; the other lift $\{\varphi_{p,p}\}$ of $\SO(3)$, which fixes $\ell$, acts on them by $b\mapsto pb\bar p$, with spin $0\oplus1$.
 \end{enumerate}
 \end{corollary}
 
@@ -949,7 +949,7 @@ The two theorems make Singh's dichotomy concrete. On $S\times\R^3$ the deviation
 \section{Exceptional Lie algebras}\label{sec:exceptional}
 %======================================================================
 
-\subsection{The centraliser of $\SU(3)$ in $E_8$}
+\subsection{The centraliser of \texorpdfstring{$\SU(3)$ in $E_8$}{SU(3) in E8}}
 Let $\Phi_8\subset\R^8$ be the $E_8$ root system: the $112$ vectors $\pm e_i\pm e_j$ and the $128$ vectors $\tfrac12(\pm1,\dots,\pm1)$ with an even number of minus signs. Let $\alpha_1=e_1-e_2$, $\alpha_2=e_2-e_3$, which span an $A_2$ subsystem, and let $\su(3)\subset\mathfrak e_8$ be the corresponding regular subalgebra.
 
 \begin{theorem}\label{thm:E8E6}
@@ -961,12 +961,12 @@ The same argument shows that the centraliser of a regular $\su(3)$ in $\mathfrak
 \end{theorem}
 
 \begin{proof}
-Work over $\C$ and pass to compact forms at the end. Let $\mathfrak t$ be the Cartan subalgebra. An element commuting with $h_{\alpha_1},h_{\alpha_2}$ lies in $\mathfrak t\oplus\bigoplus_{\beta\perp\alpha_1,\alpha_2}\fg_\beta$. It commutes with $e_{\pm\alpha_i}$ exactly when its Cartan part lies in $\ker\alpha_1\cap\ker\alpha_2$ and, for each root space component $\fg_\beta$, $\beta\pm\alpha_i$ is not a root; in a simply laced system $\beta\perp\alpha$ already forces $|\beta\pm\alpha|^2=4$, so $\beta\pm\alpha$ is not a root. Hence the centraliser is $(\ker\alpha_1\cap\ker\alpha_2)\oplus\bigoplus_{\beta\in\Phi_8\cap A_2^\perp}\fg_\beta$. Direct enumeration gives $|\Phi_8\cap A_2^\perp|=72$, spanning a space of rank $6$. A simply laced root system of rank $6$ with $72$ roots is $E_6$: the irreducible ones of rank six have $42$ ($A_6$), $60$ ($D_6$) and $72$ ($E_6$) roots, and reducible ones have at most $42$. So the centraliser has dimension $6+72=78$ and is $\mathfrak e_6$. Grouping the remaining $240-72-6=162$ roots by their inner products with the fundamental coweights of $A_2$ gives $6$ roots of $A_2$ and $81+81$ roots in the weights of $3$ and $\bar3$, each occurring with multiplicity $27$, which is the stated decomposition. For $\mathfrak e_6$, the same enumeration inside $\Phi_8\cap A_2^\perp$ with an $A_2$ subsystem gives $12$ orthogonal roots of rank $4$, which is $A_2\times A_2$.
+Work over $\C$ and pass to compact forms at the end. Let $\mathfrak t$ be the Cartan subalgebra. An element commuting with $h_{\alpha_1},h_{\alpha_2}$ lies in $\mathfrak t\oplus\bigoplus_{\beta\perp\alpha_1,\alpha_2}\fg_\beta$. It commutes with $e_{\pm\alpha_i}$ exactly when its Cartan part lies in $\ker\alpha_1\cap\ker\alpha_2$ and, for each root space component $\fg_\beta$, $\beta\pm\alpha_i$ is not a root; in a simply laced system $\beta\perp\alpha$ already forces $|\beta\pm\alpha|^2=4$, so $\beta\pm\alpha$ is not a root. Hence the centraliser is $(\ker\alpha_1\cap\ker\alpha_2)\oplus\bigoplus_{\beta\in\Phi_8\cap A_2^\perp}\fg_\beta$. Direct enumeration gives $|\Phi_8\cap A_2^\perp|=72$, spanning a space of rank $6$. A simply laced root system of rank $6$ with $72$ roots is $E_6$: the irreducible ones of rank six have $42$ ($A_6$), $60$ ($D_6$) and $72$ ($E_6$) roots, and reducible ones have at most $42$. So the centraliser has dimension $6+72=78$ and is $\mathfrak e_6$. Grouping the remaining $240-72-6=162$ roots by their inner products with the fundamental coweights of $A_2$ gives $81+81$ roots in the weights of $3$ and $\bar3$, each weight occurring $27$ times; with the $6$ roots of $A_2$ and the Cartan subalgebra this is the stated decomposition. For $\mathfrak e_6$, the same enumeration inside $\Phi_8\cap A_2^\perp$ with an $A_2$ subsystem gives $12$ orthogonal roots of rank $4$, which is $A_2\times A_2$.
 \end{proof}
 
 This is the subgroup $(\SU(3)\times E_6)/\mathbb Z_3$ of $E_8$ \cite{Slansky1981,Adams1996}. In Singh's picture the $\SU(3)$ is the geometric one whose Okubo idempotents choose the direction of spacetime, and $E_6$ is the inner space of the forces; \cref{thm:E8E6} is his statement that whatever commutes with this $\SU(3)$ is exactly $E_6$ \cite{Singh2026,Singh2025E8}.
 
-\subsection{$E_8$ is the smallest home for $\mathfrak g_2\oplus\mathfrak f_4$}
+\subsection{\texorpdfstring{$E_8$ is the smallest home for $\mathfrak g_2\oplus\mathfrak f_4$}{E8 is the smallest home for g2+f4}}
 The derivation algebra of $\OO$ is $\mathfrak g_2$, and that of the exceptional Jordan algebra $J_3(\OO)$ is $\mathfrak f_4$ \cite{Freudenthal1964,Tits1966}. The Freudenthal--Tits construction gives
 \[
 \mathfrak e_8=\mathfrak g_2\oplus\mathfrak f_4\oplus(\Imag\OO\otimes J_3(\OO)_0),\qquad 248=14+52+7\cdot26 .
@@ -1012,7 +1012,7 @@ with norm $N(x)=\tfrac16\tr(x^2)$. It is Hermitian and traceless, so $\mathcal P
 \begin{equation}\label{eq:symcomp}
 N(x*y)=N(x)N(y),\qquad (x*y)*x=x*(y*x)=N(x)\,y,\qquad \ip{x*y}z=\ip x{y*z}.
 \end{equation}
-The eight generators are Okubo's pseudo-octonions; Petersson identified the algebra as an isotope of the octonions \cite{Petersson1969}.
+The eight generators are Okubo's pseudo-octonions. Algebras of this kind are related to the octonions through Petersson's isotopes \cite{Petersson1969}; the eight-dimensional flexible composition algebras are classified in \cite{ElduqueMyung1993,KMRT1998}.
 
 \begin{theorem}\label{thm:okubo}
 The nonzero idempotents of $(\mathcal P,*)$ are exactly the matrices $X=3P-I$ with $P$ a rank-one orthogonal projection. They form a single $\SU(3)$-orbit $\mathcal E\cong\SU(3)/S(\U(1)\times\U(2))\cong\CP^2$, a compact manifold of real dimension $4$, and $T_X\mathcal E=\{[A,X]:A\in\su(3)\}$ is the space of elements of $\mathcal P$ that are off-diagonal with respect to $\C^3=\mathrm{im}\,P\oplus\ker P$.
@@ -1023,7 +1023,7 @@ For any $x$, $x*x=(\mu+\bar\mu)x^2-\tfrac13\tr(x^2)I=x^2-\tfrac13\tr(x^2)I$. So 
 \end{proof}
 
 \begin{theorem}[No time in the frame]\label{thm:nolorentz}
-Every $\SU(3)$-invariant symmetric bilinear form on $\mathcal E$ is a constant multiple of the Fubini--Study metric, which is the restriction of the Okubo norm. In particular no invariant form is Lorentzian. Moreover $\mathcal E$ admits no Lorentzian metric whatsoever.
+Every $\SU(3)$-invariant symmetric $2$-tensor field on $\mathcal E$ is a constant multiple of the Fubini--Study metric, which is the restriction of the Okubo norm. In particular no invariant form is Lorentzian. Moreover $\mathcal E$ admits no Lorentzian metric whatsoever.
 \end{theorem}
 
 \begin{proof}
@@ -1084,7 +1084,7 @@ Step in \cite{Singh2026} & Result in this paper\\
 3. Only $1,2,4,8$ directions & \cref{thm:hurwitz}, with complete proof\\
 4. Spin needs four more directions & the unit quaternions $S^3\subset\HH\ell$ carry the spin-$\tfrac12$ action (\cref{cor:spin}(b))\\
 5. Turns of space and inner turns side by side & \cref{thm:split,cor:spin}\\
-6. Space and inner directions part when brackets stop mattering & \cref{thm:locus,cor:collapse}; consequences under \cref{cond:S} in \cref{thm:S}\\
+6. Space and inner directions part when brackets stop mattering & where brackets stop mattering: \cref{thm:locus,cor:collapse}; consequences under \cref{cond:S} in \cref{thm:S}; the conjecture is not proved, and with the frame as space the choice of $X$ alone does not achieve it (\cref{thm:Xsep})\\
 7. The law & stated as \cref{cond:S}; \cref{thm:S} gives what it forces\\
 \midrule
 Okubo idempotents as a Higgs field & \cref{thm:okubo}: they form $\CP^2$\\
@@ -1095,9 +1095,9 @@ Time direction missing & no Lorentzian metric on $\mathcal E$ (\cref{thm:noloren
 Inner space $E_6$ & \cref{thm:E8E6}\\
 Where spacetime ends & critical set of the frame (\cref{prop:frame})\\
 Two linked algebras point to $E_8$ & \cref{thm:smallestE8}\\
-One algebra is not enough & \cref{thm:S}(b)\\
-How choosing $X$ relates to the brackets & not by itself: \cref{thm:Xsep}\\
-Gravity frame in $E_8$; matter on a leaf & depend on chosen actions and Singh's other papers (\cref{sec:ledger})\\
+One algebra is not enough & under \cref{cond:S}: \cref{thm:S}(b),(c)\\
+How choosing $X$ relates to the brackets & in the octonion algebra of $X$, with the frame as space: not by itself (\cref{thm:Xsep})\\
+Gravity frame in $E_8$; matter on a leaf & depend on chosen actions and Singh's other papers (\cref{ssec:physics})\\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -1125,7 +1125,7 @@ Assume \cref{cond:S}.
 \Cref{thm:S} is the precise form of Singh's first finding that one octonionic algebra cannot hold space, spin and an independent strong force \cite{Singh2026}: under separation, either matter shrinks to at most two real dimensions or the inner symmetry is the three-dimensional group of inner turns. The way out that Singh proposes, two linked algebras, is exactly the situation of \cref{thm:smallestE8}, and the inner space that then appears is the $E_6$ of \cref{thm:E8E6}.
 
 \subsection{The chosen idempotent and the brackets}
-Singh leaves open how the choice of the idempotent $X$ relates to the brackets, and conjectures, as step~6, that emergence makes them stop mattering between space and the inner directions \cite{Singh2026}. The following theorem answers the algebraic part of this question for the octonion algebra that $X$ itself defines. For $X\in\mathcal E$ let $\diamond_X$, $Q_X$ and $F_X=T_X\mathcal E=Q_X^\perp$ be as in \cref{thm:okubo-orient}, and let $N_X(a,b)$ and $N_X(S,I)$ be the sets of \cref{sec:octonions} formed with $\diamond_X$.
+Singh leaves open how the choice of the idempotent $X$ relates to the brackets, and conjectures, as step~6, that emergence makes them stop mattering between space and the inner directions \cite{Singh2026}. The following theorem answers the algebraic part of this question for the octonion algebra that $X$ itself defines. For $X\in\mathcal E$ let $\diamond_X$, $Q_X$ and $F_X=T_X\mathcal E=Q_X^\perp$ be as in \cref{thm:okubo-orient}, put $\Imag Q_X=Q_X\cap X^\perp$, and let $N_X(a,b)$ and $N_X(S,I)$ be the sets of \cref{sec:octonions} formed with $\diamond_X$.
 
 \begin{theorem}[The chosen idempotent does not separate]\label{thm:Xsep}
 Let $X\in\mathcal E$.
@@ -1138,18 +1138,18 @@ Let $X\in\mathcal E$.
 \begin{proof}
 By \cref{thm:okubo-orient}, $(\mathcal P,\diamond_X)$ is an octonion algebra with unit $X$ and positive definite norm, so \cref{thm:hurwitz,thm:locus} apply to it with $1$ replaced by $X$. A subalgebra $A\ni X$ is closed under conjugation, since $\bar x=2\langle x,X\rangle X/\langle X,X\rangle-x$, and the norm restricts to $A$ without degeneracy; so $A$ is a composition algebra and $\dim A\in\{1,2,4,8\}$. The frame $F=F_X$ has dimension $4$ and is orthogonal to $X\in Q_X$.
 
-(a) The inclusion $\R X+\R b\subseteq N_X(F,\{b\})$ holds because $(a\diamond_X X)\diamond_X b=a\diamond_X b=a\diamond_X(X\diamond_X b)$, because $(a\diamond_X b)\diamond_X b=a\diamond_X(b\diamond_X b)$ by alternativity, and because both sides of $(a\diamond_X\psi)\diamond_X b=a\diamond_X(\psi\diamond_X b)$ are linear in $\psi$. For the converse put $C_b=\R X+\R b$, a two-dimensional subalgebra. The elements $a\in F$ with $X,a,b$ linearly dependent form the subspace $F\cap C_b$, of dimension at most $1$ since $F\cap\R X=0$. For every other $a\in F$, \cref{thm:locus} gives $N_X(a,b)=H_a$, the quaternion subalgebra generated by $a$ and $b$, which contains $a$ and $C_b$. If $H_a$ were the same subalgebra $H$ for all such $a$, then $H$, being closed, would contain $F$, and $F\subseteq H\cap X^\perp$, which has dimension $3$; this is false. So there are $a,a'\in F$ with $H_a\ne H_{a'}$. Their intersection is a subalgebra containing $C_b$, of dimension at least $2$ and less than $4$, hence equal to $C_b$. Therefore $N_X(F,\{b\})\subseteq N_X(a,b)\cap N_X(a',b)=C_b$.
+(a) The inclusion $\R X+\R b\subseteq N_X(F,\{b\})$ holds because $(a\diamond_X X)\diamond_X b=a\diamond_X b=a\diamond_X(X\diamond_X b)$, because $(a\diamond_X b)\diamond_X b=a\diamond_X(b\diamond_X b)$ by alternativity, and because both sides of $(a\diamond_X\psi)\diamond_X b=a\diamond_X(\psi\diamond_X b)$ are linear in $\psi$. For the converse put $C_b=\R X+\R b$, a two-dimensional subalgebra. The elements $a\in F$ with $X,a,b$ linearly dependent form the subspace $F\cap C_b$, of dimension at most $1$ since $F\cap\R X=0$. For every other $a\in F$, \cref{thm:locus} gives $N_X(a,b)=H_a$, the quaternion subalgebra generated by $a$ and $b$, which contains $a$ and $C_b$. If $H_a$ were the same subalgebra $H$ for all such $a$, then $H$ would contain $F$, because these $a$ span $F$ (they form the complement in $F$ of a subspace of dimension at most $1$), and $F\subseteq H\cap X^\perp$, which has dimension $3$; this is false. So there are $a,a'\in F$ with $H_a\ne H_{a'}$. Their intersection is a subalgebra containing $C_b$, of dimension at least $2$ and less than $4$, hence equal to $C_b$. Therefore $N_X(F,\{b\})\subseteq N_X(a,b)\cap N_X(a',b)=C_b$.
 
 (b) By (a), $N_X(F,I)\subseteq C_b\cap C_{b'}$, a subalgebra containing $X$. Since $b'\notin C_b$, the two planes differ, so the intersection has dimension $1$ and equals $\R X$; and $X\in N_X(F,I)$. The set $\Imag Q_X$ has dimension $3$ and $F$ has dimension $4$, both orthogonal to $X$, so each contains such $b$ and $b'$.
 \end{proof}
 
-With the frame as space, therefore, the brackets keep mattering for every inner direction inside the algebra that $X$ defines: matter that associates with the four frame directions and with one inner direction lies in a plane, and with two in the line $\R X$. By \cref{thm:S}(a), separation with a matter space of dimension four needs space to be the imaginary part of a quaternion subalgebra that contains every inner direction, and the coassociative frame $F_X$ is not of that form. So, read in the octonion algebra that $X$ defines, the choice of $X$ does not by itself make the brackets stop mattering, and the law of step~7 is not the choice of $X$ alone. The inner space $E_6$ of \cref{thm:E8E6} lies outside that algebra, and brackets between it and the frame are not defined there. A numerical check is in the supplementary file \texttt{frame\_brackets.py}.
+With the frame as space, therefore, the brackets keep mattering for every inner direction inside the algebra that $X$ defines: matter that associates with the four frame directions and with one inner direction lies in a plane, and with two in the line $\R X$. By contrast, under \cref{cond:S} with space $\Imag\HH_X$ and every inner direction in $\HH_X$, matter can be the four-dimensional $\HH_X$ (\cref{thm:S}(a)). In the algebra of $X$ this happens for space $\Imag Q_X$, since $N_X(\Imag Q_X,\Imag Q_X)=Q_X$: the choice of $X$ does single out an associative quaternion subalgebra. It does not happen for the frame $F_X=Q_X^\perp$, which by (a) allows matter of dimension at most two for every choice of inner directions. The proof uses only $\dim F_X=4$ and $F_X\perp X$, and the conclusion of (a) holds for every three-dimensional subspace $S\subset F_X$ as well, because no such $S$ is the imaginary part of a quaternion subalgebra: for orthonormal $a,a'\in S$ the product $a\diamond_Xa'$ lies in $Q_X$, not in $F_X$. So, read in the octonion algebra that $X$ defines and with the frame as space, the choice of $X$ does not by itself make the brackets stop mattering, and the law of step~7 is not the choice of $X$ alone. The inner space $E_6$ of \cref{thm:E8E6} lies outside that algebra, and brackets between it and the frame are not defined there. A numerical check is in the supplementary file \texttt{frame\_brackets.py}.
 
-\subsection{What the note leaves to physics}
+\subsection{What the note leaves to physics}\label{ssec:physics}
 Several items of \cite{Singh2026} are not mathematical statements, and no theorem of this paper settles them: the premises of steps~1 and~2 and the motivated choice of step~4; the items the note marks as its picture, namely that the atoms of spacetime and matter choose $X$, that the four directions of $\mathcal E$ become spacetime, and that pre-spacetime returns where the frame degenerates (\cref{prop:frame} gives the mathematical side); the law of step~7, which \cref{cond:S} states as a condition; the actions for gravity and for the $E_6$ Yang--Mills field, which are chosen rather than derived; the results on a gravity frame in $E_8$ and on matter on a four-dimensional leaf, which depend on constructions and assumptions of Singh's other papers \cite{Singh2025E8,Singh2026pred}; and the tasks the note lists ahead, namely the one law, the emergence of spacetime, three families, and the recovery of quantum theory with its departures. The proposed mass rule $m_u/m_d=4/9$ is a comparison with lattice values, which the note reports as $0.465\pm0.024$ and $0.485\pm0.019$.
 
 \subsection{Further steps of the construction}
-The self-dual form of gravity of Plebański \cite{Plebanski1977} and Ashtekar \cite{Ashtekar1986} yields Einstein's equations with a cosmological constant from an $\su(2)$ connection and a constraint on a triple of 2-forms; in Singh's construction the $\su(2)$ is one chiral half of the connection, which by \cref{thm:split} is a factor of $K_{\HH}\cong(\Sp(1)\times\Sp(1))/\pm1$. Graviweak unification, which reads gravity as the right-handed partner of the weak force, is due to Nesti and Percacci \cite{NestiPercacci2008}. The theorem of Distler and Garibaldi \cite{DistlerGaribaldi2010} forbids chiral matter when gravity and all matter sit inside $E_8$ itself; Singh's matter comes from a six-dimensional construction with split biquaternions, outside its hypotheses. The charge ratio $1:2:3$ of down quark, up quark and electron arises from octonionic counting \cite{Furey2018}; the corresponding ratio of square roots of masses, $\sqrt{m_u/m_d}=2/3$, is an empirical comparison with lattice values $0.465\pm0.024$ and $0.485\pm0.019$ for $m_u/m_d$ against $4/9\approx0.444$, and is recorded here as a numerical observation \cite{Singh2026,Singh2026pred}.
+The self-dual form of gravity of Plebański \cite{Plebanski1977} and Ashtekar \cite{Ashtekar1986} yields Einstein's equations with a cosmological constant from an $\su(2)$ connection and a constraint on a triple of 2-forms; in Singh's construction the $\su(2)$ is one chiral half of the connection, which Singh identifies with a factor of $K_{\HH}\cong(\Sp(1)\times\Sp(1))/\pm1$ (\cref{thm:split}); this identification is not proved here. Graviweak unification, which reads gravity as the right-handed partner of the weak force, is due to Nesti and Percacci \cite{NestiPercacci2008}. The theorem of Distler and Garibaldi \cite{DistlerGaribaldi2010} forbids chiral matter when gravity and all matter sit inside $E_8$ itself; Singh's matter lives on a leaf built from split biquaternions \cite{Singh2026}, outside its hypotheses. The charge ratio $1:2:3$ of down quark, up quark and electron arises from octonionic counting \cite{Furey2018}; the corresponding ratio of square roots of masses, $\sqrt{m_u/m_d}=2/3$, is the mass rule discussed in \cref{ssec:physics} \cite{Singh2026,Singh2026pred}.
 
 \begin{figure}[htbp]
 \centering
@@ -1173,10 +1173,10 @@ On the algebraic side, the octonions are surveyed by Baez \cite{Baez2002} and Co
 %======================================================================
 
 \subsection{Part I}
-We have given a complete theory of Levi-Civita deviation on Calabi--Yau manifolds. The variation formula (\cref{thm:variation}) expresses transport around any loop as an ordered exponential of transported curvature and bounds the deviation by the curvature flux, with no convergence condition. On Calabi--Yau manifolds the deviation is complex linear with determinant one and nonpositive real trace (\cref{thm:trace}). Kähler type halves at most the area that the curvature sees and never removes it (\cref{thm:typeKahler}). In complex dimension two, hyperkähler symmetry kills the curvature on the three Kähler forms, and the first-order deviation vanishes only on the kernel of the Weyl operator (\cref{thm:HK}). On the Eguchi--Hanson space every small loop deviates, with norm between $2$ and $4$ times $\varepsilon^2a^4/r^6$ (\cref{thm:EH}). Transport around Killing orbits has the closed form $\exp(-2\pi\nabla\xi)$ (\cref{prop:killing}), and parallel spinors have the chirality pattern of \cref{prop:spinors}.
+We have given a complete theory of Levi-Civita deviation on Calabi--Yau manifolds. The variation formula (\cref{thm:variation}) expresses transport around any loop as an ordered exponential of transported curvature and bounds the deviation by the curvature flux, with no convergence condition. On Calabi--Yau manifolds with holonomy in $\SU(n)$ the deviation is complex linear with determinant one and nonpositive real trace (\cref{thm:trace}). Kähler type halves at most the area that the curvature sees and never removes it (\cref{thm:typeKahler}). In complex dimension two, hyperkähler symmetry kills the curvature on the three Kähler forms, and the first-order deviation vanishes only on the kernel of the Weyl operator (\cref{thm:HK}). On the Eguchi--Hanson space every small loop deviates, with norm between $2$ and $4$ times $\varepsilon^2a^4/r^6$ (\cref{thm:EH}). Transport around Killing orbits has the closed form $\exp(-2\pi\nabla\xi)$ (\cref{prop:killing}), and parallel spinors have the chirality pattern of \cref{prop:spinors}.
 
 \subsection{Part II}
-Every algebraic step of Singh's parent-geometry programme is a theorem. Turns preserving a quaternion split into inner turns and spin-$\tfrac12$ turns of space (\cref{thm:split,cor:spin}). Space and inner directions associate exactly on the quaternion they generate (\cref{thm:locus}), and separation forces either quaternionic matter with inner group $\SU(2)$ or matter of dimension at most two (\cref{thm:S}). The Okubo idempotents form $\CP^2$, whose tangent spaces are coassociative and oriented by the associator, and which carries no Lorentzian metric (\cref{thm:okubo,thm:nolorentz,thm:okubo-orient}). The commutant of the geometric $\SU(3)$ in $E_8$ is $E_6$, and $E_8$ is the smallest simple algebra containing $\mathfrak g_2\oplus\mathfrak f_4$ (\cref{thm:E8E6,thm:smallestE8}). The holonomy groups of K3 and of irreducible Calabi--Yau threefolds are, respectively, Singh's inner turns and the colour group (\cref{thm:K3inner,thm:CY3G2}). In the octonion algebra defined by the chosen idempotent, the frame and any inner direction $b$ associate only on $\R X+\R b$, so the choice of $X$ does not by itself make the brackets stop mattering (\cref{thm:Xsep}).
+The algebraic statements underlying Singh's parent-geometry programme are theorems; the conjecture of step~6 and the law of step~7 are not proved here. Turns preserving a quaternion split into inner turns and spin-$\tfrac12$ turns of space (\cref{thm:split,cor:spin}). Space and inner directions associate exactly on the quaternion they generate (\cref{thm:locus}), and separation forces either quaternionic matter with inner group $\SU(2)$ or matter of dimension at most two (\cref{thm:S}). The Okubo idempotents form $\CP^2$, whose tangent spaces are coassociative and oriented by the associator, and which carries no Lorentzian metric (\cref{thm:okubo,thm:nolorentz,thm:okubo-orient}). The commutant of the geometric $\SU(3)$ in $E_8$ is $E_6$, and $E_8$ is the smallest simple algebra containing $\mathfrak g_2\oplus\mathfrak f_4$ (\cref{thm:E8E6,thm:smallestE8}). The holonomy groups of K3 and of irreducible Calabi--Yau threefolds are, respectively, Singh's inner turns and the colour group (\cref{thm:K3inner,thm:CY3G2}). In the octonion algebra defined by the chosen idempotent, the frame and any inner direction $b$ associate only on $\R X+\R b$, so the choice of $X$ does not by itself make the brackets stop mattering (\cref{thm:Xsep}).
 
 \subsection{Further directions}
 Three directions follow naturally. First, spinor and form transport: \cref{thm:variation} applies to every associated bundle, and the deviation of parallel forms is constrained by \cref{prop:spinors}. Second, the dynamics behind \cref{cond:S}: any action whose critical points satisfy it inherits \cref{thm:S}. Third, a time direction: by \cref{thm:nolorentz} it requires structure beyond the Okubo frame, and the split algebras with a unit of square $+1$ are the natural candidates.
@@ -1215,7 +1215,7 @@ The series converges when $\int_0^1\|A\|<\pi$ \cite{MoanNiesen2008}. For a small
 On a hyperkähler manifold the curvature endomorphisms commute with $I$, $J$ and $K$, so they lie in the $\mathfrak{sp}(n)$ commuting with the quaternionic structure; in real dimension four, $\mathfrak{sp}(1)=\su(2)$ is one factor of $\so(4)=\su(2)\oplus\su(2)$, the factor $\Lambda^2_{\mathrm W}$ of \cref{sec:HK}. The three Kähler forms span the other factor, on which the curvature vanishes. A unit 2-plane has equal components of norm $1/\sqrt2$ in both factors, so \emph{no} 2-plane is invariant under the quaternionic action in the sense needed for a first-order cancellation, and first-order cancellation occurs only on $\ker W$ (\cref{thm:HK}).
 
 \section{Computational checks}\label{app:computations}
-All analytic statements in this paper are proved in the text. As an independent check, the following computations were carried out in exact or double-precision arithmetic; the code and its output are available at the \href{https://github.com/anaxia-research/holonomy-deviations-octonions}{repository}.
+All theorems, propositions, lemmas and corollaries in this paper are proved in the text or quoted with a reference; the expansion of \S4.3 and the error estimate of \S7.5 are stated without proof. As an independent check, the following computations were carried out in exact or double-precision arithmetic; the code and its output are available at the \href{https://github.com/anaxia-research/holonomy-deviations-octonions}{repository}.
 \begin{enumerate}[leftmargin=2em]
 \item Eguchi--Hanson: the Riemann tensor of \eqref{eq:EH} computed symbolically from the Christoffel symbols, giving the curvature forms of \cref{prop:EHcurv} and $\Ric=0$; the connection forms obtained by solving Cartan's first structure equation.
 \item Octonions: multiplicativity of the norm, alternativity, the automorphism property of $\varphi_{p,q}$ for random $p,q$ (error below $10^{-15}$), the dimensions $4,2,1$ of the associativity loci of \cref{cor:collapse}, and the associator of orthonormal triples in $\HH\ell$ (norm $2$, along the fourth vector, orientation $-1$).
@@ -1246,9 +1246,9 @@ All analytic statements in this paper are proved in the text. As an independent 
 
 \bibitem{Besse1987} A.~L.~Besse, \emph{Einstein Manifolds}, Springer, Berlin, 1987. \doi{10.1007/978-3-540-74311-8}
 
-\bibitem{BhattacharjeeRS2022} D.~Bhattacharjee, Establishing equivalence among hypercomplex structures via Kodaira embedding theorem for non-singular quintic 3-fold having positively closed $(1,1)$-form Kähler potential, Research Square preprint, 2022. \doi{10.21203/rs.3.rs-1635957/v1}
+\bibitem{BhattacharjeeRS2022} D.~Bhattacharjee, Establishing equivalence among hypercomplex structures via Kodaira embedding theorem for non-singular quintic 3-fold having positively closed $(1,1)$-form Kähler potential $i2^{-1}\partial\partial^*\rho$, Research Square preprint, 2022. \doi{10.21203/rs.3.rs-1635957/v1}
 
-\bibitem{BhattacharjeeARJOM2023} D.~Bhattacharjee, KK theory and K theory for type II strings formalism, \emph{Asian Res. J. Math.} \textbf{19}(9) (2023), 79--94. \doi{10.9734/ARJOM/2023/v19i9701}
+\bibitem{BhattacharjeeARJOM2023} D.~Bhattacharjee, S.~S.~Roy, R.~Sadhu and A.~K.~Behera, KK theory and K theory for type II strings formalism, \emph{Asian Res. J. Math.} \textbf{19}(9) (2023), 79--94. \doi{10.9734/ARJOM/2023/v19i9701}
 
 \bibitem{BhattacharjeeDR2026} D.~Bhattacharjee, Derivations, Jordan structures and Leech vectors in Dixon--Rosenfeld and monstrous models, Preprints, 2026. \doi{10.20944/preprints202611.1699.v1}
 
@@ -1340,9 +1340,9 @@ All analytic statements in this paper are proved in the text. As an independent 
 
 \bibitem{Singh2026} T.~P.~Singh, Riemann meets Ehresmann: in search of a parent geometry, version 1.4, Zenodo, 21 December 2026. \doi{10.5281/zenodo.25477693}
 
-\bibitem{Singh2025E8} T.~P.~Singh, Trace dynamics, octonions and unification: an $E_8\times E_8$ theory of unification, arXiv:2501.18139, 2025.
+\bibitem{Singh2025E8} T.~P.~Singh, Trace dynamics, octonions and unification: an $E_8\times E_8$ theory of unification, \emph{J. Phys.: Conf. Ser.} \textbf{2912} (2024), 012009; arXiv:2501.18139. \doi{10.1088/1742-6596/2912/1/012009}
 
-\bibitem{Singh2026pred} T.~P.~Singh, Experimental predictions of the $E_8\times\omega E_8$ octonionic unification program, arXiv:2604.06288, 2026.
+\bibitem{Singh2026pred} T.~P.~Singh, Experimental predictions of the $E_8\times\omega E_8$ octonionic unification program: a falsification-oriented catalogue for quantum foundations, particle physics, gravitation, and cosmology, arXiv:2604.06288v2, 2026.
 
 \bibitem{Slansky1981} R.~Slansky, Group theory for unified model building, \emph{Phys. Rep.} \textbf{79} (1981), 1--128. \doi{10.1016/0370-1573(81)90092-2}
 

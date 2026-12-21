@@ -4,7 +4,7 @@ off-diagonal block coupling index 0 with indices 1, 2) and quaternion subalgebra
    N(S, I) = { psi : (a <> psi) <> b = a <> (psi <> b) for all a in S, b in I }
 as the null space of the stacked linear maps psi -> associator-type differences, for:
    S = F with I = Im Q_X, I = F, I = {b} for random b (expected dims 1, 1, 2), and I = {b, b'} (expected 1);
-   S = Im Q_X with I = Im Q_X (expected 4: the quaternion Q_X, as in Corollary 10.5(a)).
+   S = Im Q_X with I = Im Q_X (expected 4: the quaternion Q_X, as in Corollary 10.8(a)).
 Also checks that R X + R b is contained in N(F, {b})."""
 import numpy as np
 mu = (3 + 1j * np.sqrt(3)) / 6
@@ -21,8 +21,8 @@ B.append(np.diag([1, -1, 0]).astype(complex)); B.append(np.diag([1, 1, -2]).asty
 M = np.array([b.flatten() for b in B]).T
 def coords(z): c = np.linalg.lstsq(M, z.flatten(), rcond=None)[0]; return c.real
 F = [B[0], B[1], B[2], B[3]]                                   # frame T_X E
-Q = [X, B[4], B[5], B[6]]                                       # quaternion subalgebra Q_X (unit X)
-ImQ = [B[4], B[5], B[6]]
+ImQ = [B[4], B[5], np.diag([0, 1, -1]).astype(complex)]         # Im Q_X = Q_X ∩ X^perp
+Q = [X] + ImQ                                                    # quaternion subalgebra Q_X (unit X)
 def Ndim(S, I):
     rows = []
     for a in S:
