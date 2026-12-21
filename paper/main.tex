@@ -11,7 +11,7 @@
 \usetikzlibrary{arrows.meta,positioning}
 \usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
 \usepackage[nameinlink]{cleveref}
-\hypersetup{pdftitle={Holonomy Deviations on Calabi-Yau Manifolds and the Algebra of an Octonionic Parent Geometry},pdfauthor={Deep Bhattacharjee, Soumendra Nath Thakur, Shounak Bhattacharya, Priyanka Samal}}
+\hypersetup{pdftitle={Holonomy Deviations from Calabi-Yau Manifolds to Octonions},pdfauthor={Deep Bhattacharjee, Soumendra Nath Thakur, Shounak Bhattacharya, Priyanka Samal}}
 
 \numberwithin{equation}{section}
 \theoremstyle{plain}
@@ -71,7 +71,7 @@
 
 \begin{document}
 
-\title[Holonomy Deviations and an Octonionic Parent Geometry]{Holonomy Deviations on Calabi--Yau Manifolds and the Algebra of an Octonionic Parent Geometry}
+\title{Holonomy Deviations from Calabi--Yau Manifolds to Octonions}
 
 \author[D. Bhattacharjee]{Deep Bhattacharjee}
 \address{Electro-Gravitational Space Propulsion Laboratory (EGSPL)}
@@ -97,7 +97,7 @@
 \keywords{holonomy deviation; Calabi--Yau manifolds; octonions}
 
 \begin{abstract}
-Levi-Civita transport around a loop deviates from the identity by at most the curvature flux through a spanning disc; on a Calabi--Yau manifold with holonomy in $\SU(n)$ it has complex determinant one, Kähler type never removes the first-order deviation, and on the Eguchi--Hanson space every small loop deviates. We then prove the algebraic statements underlying T.~P.~Singh's parent geometry for gravity and the gauge forces: the split of octonionic turns into spin-$\tfrac12$ turns of space and inner turns, the loci where brackets stop mattering, the Okubo frame $\CP^2$ with no Lorentzian metric, and $E_8$ as the smallest home of the two exceptional derivation algebras, with $E_6$ commuting with the geometric $\SU(3)$. We also answer an algebraic form of his open question on the chosen idempotent: in the octonion algebra it defines, the four frame directions associate with an inner direction $b$ only on the plane spanned by the unit and $b$, so with the frame as space the choice alone does not separate space from the inner directions.
+Levi-Civita transport around a loop deviates from the identity by at most the curvature flux through a spanning disc; on a Calabi--Yau manifold with holonomy in $\SU(n)$ it has complex determinant one, Kähler type never removes the first-order deviation, and on the Eguchi--Hanson space every small loop deviates. We then prove the algebra of T.~P.~Singh's parent geometry for gravity and the gauge forces. Octonionic turns split into spin-$\tfrac12$ turns of space and inner turns. Space and the inner directions part exactly when the brackets stop mattering on space, that is, exactly when space is the imaginary part of a quaternion subalgebra; this is his conjectured step~6 in exact form. For an Okubo idempotent, space is the three directions commuting with it and the four frame directions are the inner directions; no three frame directions can be space. The idempotents form $\CP^2$ with no Lorentzian metric, $E_8$ is the smallest home of the two exceptional derivation algebras, and it contains exactly three copies of the $27$ of the $E_6$ commuting with the geometric $\SU(3)$.
 \end{abstract}
 
 \maketitle
@@ -120,7 +120,7 @@ The first version of this paper \cite{BhattacharjeeV1} introduced the \emph{devi
 where $\tau_\gamma$ is Levi-Civita transport around a loop $\gamma$, and studied it on Calabi--Yau manifolds of complex dimension one to four. The present version keeps every section of the first one, proves each of its theorems in full, and corrects six of them (see \cref{rem:corrections}). It then adds a second part, which answers the mathematical questions raised by T.~P.~Singh's account of a ``parent geometry'' for gravity and the gauge forces \cite{Singh2026}.
 
 \subsection{Riemann meets Ehresmann}
-Singh's note \cite{Singh2026} starts from the observation that gravity and the gauge forces share one plot. In both, something is carried around a loop by a connection, and the change is curvature. They differ only in glue. Riemann's frames are soldered to spacetime: the arrow points along a direction in which one can walk. Ehresmann's frames are not: a quark's colour also points somewhere, but one cannot walk towards red. Singh asks whether both could descend from one parent, built on the octonions and the exceptional Lie algebras, and lists the steps of the argument with their standing. The steps he labels as proven or as known algebra are mathematical statements, and this paper proves each of them in a precise form. For the conjectured step~6 it proves where the brackets stop mattering (\cref{thm:locus,cor:collapse}) and shows that, in the octonion algebra defined by the chosen idempotent and with the frame as space, the choice alone does not make them stop mattering (\cref{thm:Xsep}). The premises of steps~1 and~2, the motivation of step~4 and the dynamical law of step~7 are not mathematical statements; we state the law as a named condition (\cref{cond:S}) and prove exactly what follows from it.
+Singh's note \cite{Singh2026} starts from the observation that gravity and the gauge forces share one plot. In both, something is carried around a loop by a connection, and the change is curvature. They differ only in glue. Riemann's frames are soldered to spacetime: the arrow points along a direction in which one can walk. Ehresmann's frames are not: a quark's colour also points somewhere, but one cannot walk towards red. Singh asks whether both could descend from one parent, built on the octonions and the exceptional Lie algebras, and lists the steps of the argument with their standing. The steps he labels as proven or as known algebra are mathematical statements, and this paper proves each of them in a precise form. Step~6, his conjecture that space and the inner directions part when the brackets stop mattering, is proved in exact form: they part exactly when the brackets stop mattering on space, and exactly when space is the imaginary part of a quaternion subalgebra (\cref{thm:part}). For the chosen idempotent $X$ the parting space is $\Imag Q_X$, and the four frame directions are its inner directions (\cref{cor:partX}); they can never be space themselves (\cref{thm:Xsep}). The premises of steps~1 and~2, the motivation of step~4 and the dynamics behind the law of step~7 are not mathematical statements; we state the law as a named condition (\cref{cond:S}), prove exactly what follows from it, and show that its algebraic content holds at every idempotent (\cref{cor:partX}(c)).
 
 Holonomy deviation is the natural meeting point. A Calabi--Yau threefold has holonomy $\SU(3)$, and $\SU(3)$ is exactly the group of octonionic symmetries fixing one imaginary direction (\cref{thm:su3}). A K3 surface has holonomy $\Sp(1)$, and this $\Sp(1)$ is exactly Singh's group of inner turns (\cref{thm:K3inner}). So, after the identifications of \cref{thm:K3inner,thm:CY3G2}, the deviation operators of CY2 and CY3 are the inner (Ehresmann-type) turns and the colour turns of Singh's picture.
 
@@ -147,16 +147,20 @@ The automorphisms of the octonions preserving a quaternion subalgebra $\HH$ form
 For octonions $a,b$ with $1,a,b$ linearly independent, $(a\psi)b=a(\psi b)$ holds exactly when $\psi$ lies in the quaternion subalgebra generated by $a$ and $b$. Space and inner directions inside one quaternion associate on that quaternion; space and the four extra directions associate only on the reals.
 \end{maintheorem}
 
+\begin{maintheorem}[Space and inner directions part, \cref{thm:part}]\label{mt:part}
+In an octonion algebra, let space be a three-dimensional subspace $S$ orthogonal to the unit, with the four orthogonal directions as inner directions. Multiplication respects this splitting exactly when the brackets stop mattering on space, and exactly when the unit and $S$ span a quaternion subalgebra; otherwise the brackets stop mattering on space only on the reals.
+\end{maintheorem}
+
 \begin{maintheorem}[The Okubo frame, \cref{thm:okubo,thm:nolorentz,thm:okubo-orient}]\label{mt:okubo}
 The nonzero idempotents of the real Okubo algebra are the matrices $3P-I$ with $P$ a rank-one projection; they form $\CP^2$, a single $\SU(3)$-orbit of real dimension four. Every $\SU(3)$-invariant metric on it is a multiple of the Fubini--Study metric, and it carries no Lorentzian metric at all. In the octonion algebra defined by an idempotent $X$, the tangent space at $X$ is coassociative, and the associator orients it.
 \end{maintheorem}
 
 \begin{maintheorem}[Exceptional algebras, \cref{thm:E8E6,thm:smallestE8}]\label{mt:E8}
-The centraliser of a regular $\su(3)$ in $\mathfrak e_8$ is $\mathfrak e_6$, and $\mathfrak e_8=(\su(3)\oplus\mathfrak e_6)\oplus(3,27)\oplus(\bar3,\overline{27})$. The algebra $\mathfrak e_8$ is the unique compact simple Lie algebra of dimension at most $248$ that contains $\mathfrak g_2\oplus\mathfrak f_4$.
+The centraliser of a regular $\su(3)$ in $\mathfrak e_8$ is $\mathfrak e_6$, and $\mathfrak e_8=(\su(3)\oplus\mathfrak e_6)\oplus(3,27)\oplus(\bar3,\overline{27})$; in particular the $27$ of $\mathfrak e_6$ occurs in $\mathfrak e_8$ exactly three times, and the commuting $\su(3)$ rotates the three copies (\cref{cor:families}). The algebra $\mathfrak e_8$ is the unique compact simple Lie algebra of dimension at most $248$ that contains $\mathfrak g_2\oplus\mathfrak f_4$.
 \end{maintheorem}
 
-\begin{maintheorem}[The chosen idempotent does not separate, \cref{thm:Xsep}]\label{mt:Xsep}
-In the octonion algebra defined by an Okubo idempotent $X$, the four frame directions $T_X\mathcal E$ and an inner direction $b\notin\R X$ associate exactly on $\R X+\R b$, and with two inner directions independent modulo $\R X$ only on $\R X$.
+\begin{maintheorem}[The chosen idempotent parts space from the frame, \cref{cor:partX,thm:Xsep}]\label{mt:Xsep}
+In the octonion algebra defined by an Okubo idempotent $X$, the space $\Imag Q_X$ of directions commuting with $X$ parts from the four frame directions $T_X\mathcal E$, which are its inner directions. No three frame directions part from their complement: the frame and an inner direction $b\notin\R X$ associate exactly on $\R X+\R b$, and with two inner directions independent modulo $\R X$ only on $\R X$.
 \end{maintheorem}
 
 
@@ -896,6 +900,39 @@ Let $\HH$ be a quaternion subalgebra and $\ell\perp\HH$ a unit.
 (a) For independent $a,b\in\Imag\HH$, $\HH(a,b)=\HH$, and the intersection over all pairs is $\HH$. (b) The inclusion $\supseteq$ holds because $\R1+\R b\subseteq\HH(a,b)$ for every $a$. Let $i,j\in\Imag\HH$ be orthonormal. If $\HH(i,b)=\HH(j,b)$, this algebra would contain $\HH$ and $b\notin\HH$, so would have dimension greater than $4$. Hence $\HH(i,b)\cap\HH(j,b)$ is a proper subalgebra of a quaternion algebra containing $1$ and $b$, so it is $\R1+\R b$ by the list of dimensions. (c) Intersect (b) for two elements, or (b) with (a).
 \end{proof}
 
+Singh's step~6 says that space and the inner directions part when the brackets stop mattering. We give both notions a precise meaning in any octonion algebra $A$ with unit $e$ and positive definite norm; by \cref{thm:hurwitz} such an $A$ is isomorphic to $\OO$, so \cref{thm:locus,cor:collapse} hold in $A$ with $1$ replaced by $e$.
+
+\begin{definition}[Parting]\label{def:part}
+A \emph{space} in $A$ is a three-dimensional subspace $S\subset e^\perp$, and its \emph{inner directions} form $V_S=(\R e\oplus S)^\perp$, of dimension four. Space and the inner directions \emph{part} if multiplication respects the splitting $A=(\R e\oplus S)\oplus V_S$:
+\[
+(\R e\oplus S)(\R e\oplus S)\subseteq\R e\oplus S,\qquad (\R e\oplus S)V_S+V_S(\R e\oplus S)\subseteq V_S,\qquad V_SV_S\subseteq\R e\oplus S .
+\]
+The brackets \emph{stop mattering on space} if $(x\psi)y=x(\psi y)$ for all $x,y,\psi\in\R e\oplus S$.
+\end{definition}
+
+\begin{theorem}[Step~6 in exact form]\label{thm:part}
+For a space $S$ in $A$ the following are equivalent:
+\begin{enumerate}[label=(\alph*)]
+\item the brackets stop mattering on space;
+\item $N(S,S)=\R e\oplus S$;
+\item $\R e\oplus S$ is a quaternion subalgebra;
+\item space and the inner directions part.
+\end{enumerate}
+When they hold, put $\HH=\R e\oplus S$. Then $V_S=\HH\ell$ for every unit $\ell\in V_S$, the automorphisms of $A$ preserving the splitting form $K_{\HH}\cong\SO(4)$, made of the turns of space and the inner turns of \cref{thm:split,cor:spin}, and $N(S,V_S)=\R e$. When they fail, $N(S,S)=\R e$.
+\end{theorem}
+
+\begin{proof}
+The associator is trilinear and vanishes when one of its arguments lies in $\R e$.
+
+(c)$\Rightarrow$(b) is \cref{cor:collapse}(a). (b)$\Rightarrow$(a): by (b), $\ass x\psi y=0$ for $x,y\in S$ and $\psi\in\R e\oplus S$, and the terms with an argument in $\R e$ vanish. (a)$\Rightarrow$(c): choose linearly independent $a,b\in S$; since $S\perp e$, the elements $e,a,b$ are independent, so \cref{thm:locus} gives $N(a,b)=\HH(a,b)$, a quaternion subalgebra. By (a), $\R e\oplus S\subseteq N(a,b)$, and both spaces have dimension $4$, so $\R e\oplus S=\HH(a,b)$.
+
+(c)$\Rightarrow$(d): the first inclusion holds because $\HH$ is a subalgebra. Let $\ell\in V_S=\HH^\perp$ be a unit. By \cref{lem:double}, $\HH\oplus\HH\ell$ is an orthogonal sum of dimension $8$, so $V_S=\HH\ell$, and \eqref{eq:CD} gives $a(d\ell)=(da)\ell$, $(b\ell)c=(b\bar c)\ell$ and $(b\ell)(d\ell)=-\bar db$ for $a,b,c,d\in\HH$, which are the other two inclusions. (d)$\Rightarrow$(c): by the first inclusion $\R e\oplus S$ is a four-dimensional subalgebra containing $e$. It is closed under $\bar x=2\ip xee-x$, and the norm is positive definite on it, so it is a composition algebra, a quaternion algebra by \cref{thm:hurwitz}.
+
+When the conditions hold, $V_S=\HH\ell$ was shown above; an automorphism preserving the splitting preserves $\HH$, so lies in $K_{\HH}$, which \cref{thm:split} describes; and $N(S,V_S)=N(\Imag\HH,\HH\ell)=\R e$ by \cref{cor:collapse}(c). When they fail, let $a,b,c$ be a basis of $S$. The quaternion subalgebras $\HH(a,b)$ and $\HH(a,c)$ differ, for otherwise this algebra would contain $\R e\oplus S$ and equal it by dimension. Their intersection is a subalgebra containing $e$ and $a$ and closed under conjugation, hence a composition algebra of dimension at least $2$ and less than $4$; by \cref{thm:hurwitz} it has dimension $2$ and equals $\R e+\R a$. In the same way $\HH(b,a)\cap\HH(b,c)=\R e+\R b$. By \cref{thm:locus}, $N(S,S)\subseteq\HH(a,b)\cap\HH(a,c)\cap\HH(b,c)\subseteq(\R e+\R a)\cap(\R e+\R b)=\R e$, and $\R e\subseteq N(S,S)$.
+\end{proof}
+
+So space and the inner directions part when, and only when, the brackets stop mattering on space; there is no intermediate case, since $N(S,S)$ is either the four-dimensional $\R e\oplus S$ or the line $\R e$. After the parting the brackets still matter between space and the inner directions, because $N(S,V_S)=\R e$: what associates with both is only the unit. This is why matter needs the further condition of step~7 (\cref{thm:S}).
+
 \begin{figure}[htbp]
 \centering
 \panel{violet}{(a) the split}{{$\OO=\HH\oplus\HH\ell$},{turns fixing $\HH$: $\SO(4)$},{inner turns $(1,q)$}}\hfill
@@ -963,6 +1000,16 @@ The same argument shows that the centraliser of a regular $\su(3)$ in $\mathfrak
 \begin{proof}
 Work over $\C$ and pass to compact forms at the end. Let $\mathfrak t$ be the Cartan subalgebra. An element commuting with $h_{\alpha_1},h_{\alpha_2}$ lies in $\mathfrak t\oplus\bigoplus_{\beta\perp\alpha_1,\alpha_2}\fg_\beta$. It commutes with $e_{\pm\alpha_i}$ exactly when its Cartan part lies in $\ker\alpha_1\cap\ker\alpha_2$ and, for each root space component $\fg_\beta$, $\beta\pm\alpha_i$ is not a root; in a simply laced system $\beta\perp\alpha$ already forces $|\beta\pm\alpha|^2=4$, so $\beta\pm\alpha$ is not a root. Hence the centraliser is $(\ker\alpha_1\cap\ker\alpha_2)\oplus\bigoplus_{\beta\in\Phi_8\cap A_2^\perp}\fg_\beta$. Direct enumeration gives $|\Phi_8\cap A_2^\perp|=72$, spanning a space of rank $6$. A simply laced root system of rank $6$ with $72$ roots is $E_6$: the irreducible ones of rank six have $42$ ($A_6$), $60$ ($D_6$) and $72$ ($E_6$) roots, and reducible ones have at most $42$. So the centraliser has dimension $6+72=78$ and is $\mathfrak e_6$. Grouping the remaining $240-72-6=162$ roots by their inner products with the fundamental coweights of $A_2$ gives $81+81$ roots in the weights of $3$ and $\bar3$, each weight occurring $27$ times; with the $6$ roots of $A_2$ and the Cartan subalgebra this is the stated decomposition. For $\mathfrak e_6$, the same enumeration inside $\Phi_8\cap A_2^\perp$ with an $A_2$ subsystem gives $12$ orthogonal roots of rank $4$, which is $A_2\times A_2$.
 \end{proof}
+
+\begin{corollary}[Three copies of the $27$]\label{cor:families}
+As a module over $\mathfrak e_6$, the complexification of $\mathfrak e_8$ is $\mathfrak e_6\oplus8\cdot\mathbf1\oplus3\cdot\mathbf{27}\oplus3\cdot\overline{\mathbf{27}}$. In particular the $\mathfrak e_6$-module $\mathbf{27}$ occurs exactly three times; the three copies span $(3,27)$, on which $\mathfrak e_6$ acts in the second factor and preserves each copy $v\otimes\mathbf{27}$, while the commuting $\su(3)$ acts in the first factor and rotates the copies into one another.
+\end{corollary}
+
+\begin{proof}
+Restrict the decomposition of \cref{thm:E8E6} to $\mathfrak e_6$: $(8,1)$ gives eight trivial modules, $(1,78)$ the adjoint, $(3,27)=\C^3\otimes\mathbf{27}$ three copies of $\mathbf{27}$ and $(\bar3,\overline{27})$ three of $\overline{\mathbf{27}}$. The irreducible modules $\mathbf1$, $\mathbf{27}$, $\overline{\mathbf{27}}$ and $\mathbf{78}$ are pairwise non-isomorphic, since they differ in dimension or, for $\mathbf{27}$ and $\overline{\mathbf{27}}$, in highest weight; so the multiplicity of $\mathbf{27}$ is exactly $3$. On $\C^3\otimes\mathbf{27}$, $\mathfrak e_6$ acts by $1\otimes\rho$ and $\su(3)$ by $\sigma\otimes1$, which gives the last statement.
+\end{proof}
+
+This is the algebraic form of the three families that Singh's note lists among its tasks \cite{Singh2026}: the $E_6$ inner space of the forces meets exactly three copies of $\mathbf{27}$ in $\mathfrak e_8$, and the geometric $\SU(3)$ whose idempotents choose the direction of spacetime turns them into one another.
 
 This is the subgroup $(\SU(3)\times E_6)/\mathbb Z_3$ of $E_8$ \cite{Slansky1981,Adams1996}. In Singh's picture the $\SU(3)$ is the geometric one whose Okubo idempotents choose the direction of spacetime, and $E_6$ is the inner space of the forces; \cref{thm:E8E6} is his statement that whatever commutes with this $\SU(3)$ is exactly $E_6$ \cite{Singh2026,Singh2025E8}.
 
@@ -1084,8 +1131,8 @@ Step in \cite{Singh2026} & Result in this paper\\
 3. Only $1,2,4,8$ directions & \cref{thm:hurwitz}, with complete proof\\
 4. Spin needs four more directions & the unit quaternions $S^3\subset\HH\ell$ carry the spin-$\tfrac12$ action (\cref{cor:spin}(b))\\
 5. Turns of space and inner turns side by side & \cref{thm:split,cor:spin}\\
-6. Space and inner directions part when brackets stop mattering & where brackets stop mattering: \cref{thm:locus,cor:collapse}; consequences under \cref{cond:S} in \cref{thm:S}; the conjecture is not proved, and with the frame as space the choice of $X$ alone does not achieve it (\cref{thm:Xsep})\\
-7. The law & stated as \cref{cond:S}; \cref{thm:S} gives what it forces\\
+6. Space and inner directions part when brackets stop mattering & proved in exact form: they part exactly when the brackets stop mattering on space (\cref{thm:part}); for the chosen $X$, space $\Imag Q_X$ parts from the frame (\cref{cor:partX}), and the frame cannot be space (\cref{thm:Xsep})\\
+7. The law & stated as \cref{cond:S}; \cref{thm:S} gives what it forces; it holds at every $X$ with matter $Q_X$ (\cref{cor:partX}(c))\\
 \midrule
 Okubo idempotents as a Higgs field & \cref{thm:okubo}: they form $\CP^2$\\
 Four directions of change & $\dim\mathcal E=4$ (\cref{thm:okubo})\\
@@ -1093,10 +1140,11 @@ Metric from the algebra & unique up to scale (\cref{thm:nolorentz})\\
 Orientation from the associator & \cref{thm:okubo-orient}\\
 Time direction missing & no Lorentzian metric on $\mathcal E$ (\cref{thm:nolorentz})\\
 Inner space $E_6$ & \cref{thm:E8E6}\\
+Three families & the $27$ of $E_6$ occurs in $\mathfrak e_8$ exactly three times (\cref{cor:families})\\
 Where spacetime ends & critical set of the frame (\cref{prop:frame})\\
 Two linked algebras point to $E_8$ & \cref{thm:smallestE8}\\
 One algebra is not enough & under \cref{cond:S}: \cref{thm:S}(b),(c)\\
-How choosing $X$ relates to the brackets & in the octonion algebra of $X$, with the frame as space: not by itself (\cref{thm:Xsep})\\
+How choosing $X$ relates to the brackets & it parts space $\Imag Q_X$ from the frame (\cref{cor:partX}); with the frame as space, not by itself (\cref{thm:Xsep})\\
 Gravity frame in $E_8$; matter on a leaf & depend on chosen actions and Singh's other papers (\cref{ssec:physics})\\
 \bottomrule
 \end{tabularx}
@@ -1125,9 +1173,9 @@ Assume \cref{cond:S}.
 \Cref{thm:S} is the precise form of Singh's first finding that one octonionic algebra cannot hold space, spin and an independent strong force \cite{Singh2026}: under separation, either matter shrinks to at most two real dimensions or the inner symmetry is the three-dimensional group of inner turns. The way out that Singh proposes, two linked algebras, is exactly the situation of \cref{thm:smallestE8}, and the inner space that then appears is the $E_6$ of \cref{thm:E8E6}.
 
 \subsection{The chosen idempotent and the brackets}
-Singh leaves open how the choice of the idempotent $X$ relates to the brackets, and conjectures, as step~6, that emergence makes them stop mattering between space and the inner directions \cite{Singh2026}. The following theorem answers the algebraic part of this question for the octonion algebra that $X$ itself defines. For $X\in\mathcal E$ let $\diamond_X$, $Q_X$ and $F_X=T_X\mathcal E=Q_X^\perp$ be as in \cref{thm:okubo-orient}, put $\Imag Q_X=Q_X\cap X^\perp$, and let $N_X(a,b)$ and $N_X(S,I)$ be the sets of \cref{sec:octonions} formed with $\diamond_X$.
+Singh leaves open how the choice of the idempotent $X$ relates to the brackets, and conjectures, as step~6, that emergence makes them stop mattering between space and the inner directions \cite{Singh2026}. The following results answer the algebraic part of this question for the octonion algebra that $X$ itself defines: $X$ parts the space $\Imag Q_X$ from the frame (\cref{cor:partX}), and the frame cannot be space (\cref{thm:Xsep}). For $X\in\mathcal E$ let $\diamond_X$, $Q_X$ and $F_X=T_X\mathcal E=Q_X^\perp$ be as in \cref{thm:okubo-orient}, put $\Imag Q_X=Q_X\cap X^\perp$, and let $N_X(a,b)$ and $N_X(S,I)$ be the sets of \cref{sec:octonions} formed with $\diamond_X$.
 
-\begin{theorem}[The chosen idempotent does not separate]\label{thm:Xsep}
+\begin{theorem}[The frame cannot be space]\label{thm:Xsep}
 Let $X\in\mathcal E$.
 \begin{enumerate}[label=(\alph*)]
 \item For every $b\in\mathcal P\setminus\R X$, $N_X(F_X,\{b\})=\R X+\R b$.
@@ -1143,10 +1191,25 @@ By \cref{thm:okubo-orient}, $(\mathcal P,\diamond_X)$ is an octonion algebra wit
 (b) By (a), $N_X(F,I)\subseteq C_b\cap C_{b'}$, a subalgebra containing $X$. Since $b'\notin C_b$, the two planes differ, so the intersection has dimension $1$ and equals $\R X$; and $X\in N_X(F,I)$. The set $\Imag Q_X$ has dimension $3$ and $F$ has dimension $4$, both orthogonal to $X$, so each contains such $b$ and $b'$.
 \end{proof}
 
-With the frame as space, therefore, the brackets keep mattering for every inner direction inside the algebra that $X$ defines: matter that associates with the four frame directions and with one inner direction lies in a plane, and with two in the line $\R X$. By contrast, under \cref{cond:S} with space $\Imag\HH_X$ and every inner direction in $\HH_X$, matter can be the four-dimensional $\HH_X$ (\cref{thm:S}(a)). In the algebra of $X$ this happens for space $\Imag Q_X$, since $N_X(\Imag Q_X,\Imag Q_X)=Q_X$: the choice of $X$ does single out an associative quaternion subalgebra. It does not happen for the frame $F_X=Q_X^\perp$, which by (a) allows matter of dimension at most two for every choice of inner directions. The proof uses only $\dim F_X=4$ and $F_X\perp X$, and the conclusion of (a) holds for every three-dimensional subspace $S\subset F_X$ as well, because no such $S$ is the imaginary part of a quaternion subalgebra: for orthonormal $a,a'\in S$ the product $a\diamond_Xa'$ lies in $Q_X$, not in $F_X$. So, read in the octonion algebra that $X$ defines and with the frame as space, the choice of $X$ does not by itself make the brackets stop mattering, and the law of step~7 is not the choice of $X$ alone. The inner space $E_6$ of \cref{thm:E8E6} lies outside that algebra, and brackets between it and the frame are not defined there. A numerical check is in the supplementary file \texttt{frame\_brackets.py}.
+With the frame as space, therefore, the brackets keep mattering for every inner direction inside the algebra that $X$ defines: matter that associates with the four frame directions and with one inner direction lies in a plane, and with two in the line $\R X$. By contrast, under \cref{cond:S} with space $\Imag\HH_X$ and every inner direction in $\HH_X$, matter can be the four-dimensional $\HH_X$ (\cref{thm:S}(a)). In the algebra of $X$ this happens for space $\Imag Q_X$, since $N_X(\Imag Q_X,\Imag Q_X)=Q_X$: the choice of $X$ does single out an associative quaternion subalgebra. It does not happen for the frame $F_X=Q_X^\perp$, which by (a) allows matter of dimension at most two for every choice of inner directions. The proof uses only $\dim F_X=4$ and $F_X\perp X$, and the conclusion of (a) holds for every three-dimensional subspace $S\subset F_X$ as well, because no such $S$ is the imaginary part of a quaternion subalgebra: for orthonormal $a,a'\in S$ the product $a\diamond_Xa'$ lies in $Q_X$, not in $F_X$. So, read in the octonion algebra that $X$ defines and with the frame as space, the choice of $X$ does not by itself make the brackets stop mattering. With the directions that commute with $X$ as space it does:
+
+\begin{corollary}[The chosen idempotent parts space from the frame]\label{cor:partX}
+Let $X\in\mathcal E$ and work in $(\mathcal P,\diamond_X)$.
+\begin{enumerate}[label=(\alph*)]
+\item The space $\Imag Q_X$ and its inner directions $F_X=T_X\mathcal E$ part: $Q_X\diamond_XQ_X\subseteq Q_X$, $Q_X\diamond_XF_X+F_X\diamond_XQ_X\subseteq F_X$ and $F_X\diamond_XF_X\subseteq Q_X$. The brackets stop mattering on $\Imag Q_X$, the automorphisms of $(\mathcal P,\diamond_X)$ preserving the splitting form $K_{Q_X}\cong\SO(4)$, and its inner turns fix $Q_X$ pointwise and turn only the frame.
+\item No three-dimensional subspace $S\subset F_X$ parts from its inner directions, and $N_X(S,S)=\R X$ for every such $S$.
+\item \Cref{cond:S} holds in $(\mathcal P,\diamond_X)$ with $\HH_X=Q_X$, every set $I$ of inner directions inside $Q_X$, and matter $\Psi=Q_X$, which is the largest matter space it allows; if $I$ contains a frame direction, then $\dim\Psi\le2$.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+(a) $\R X\oplus\Imag Q_X=Q_X$ is a quaternion subalgebra and $Q_X^\perp=F_X$ (\cref{thm:okubo-orient}); apply \cref{thm:part} with $e=X$ and $S=\Imag Q_X$, so $V_S=F_X$. (b) Let $a,a'\in S$ be orthonormal. By (a), $a\diamond_Xa'\in F_X\diamond_XF_X\subseteq Q_X$; it is nonzero because the norm is multiplicative, and it is orthogonal to $X$ because $\ip{a\diamond_Xa'}X=\ip{a'}{\bar a\diamond_XX}=-\ip{a'}a=0$ by \cref{lem:comp}(c). If $\R X\oplus S$ were a subalgebra, $a\diamond_Xa'$ would lie in $(\R X\oplus S)\cap\Imag Q_X=0$, since $S\perp Q_X$. So condition (c) of \cref{thm:part} fails, and so do the others, with $N_X(S,S)=\R X$. (c) is \cref{thm:S}(a),(b) applied in $(\mathcal P,\diamond_X)$ with $\HH_X=Q_X$; a frame direction lies outside $Q_X$.
+\end{proof}
+
+So the choice of $X$ does make space and the inner directions part, and it decides which is which: space is the three directions commuting with $X$, and the four directions in which $X$ can change are the inner directions. The algebraic content of the law of step~7 then holds at every point of $\mathcal E$; the dynamics that selects it is not a mathematical statement. The inner space $E_6$ of \cref{thm:E8E6} lies outside that algebra, and brackets between it and the frame are not defined there. A numerical check is in the supplementary file \texttt{frame\_brackets.py}.
 
 \subsection{What the note leaves to physics}\label{ssec:physics}
-Several items of \cite{Singh2026} are not mathematical statements, and no theorem of this paper settles them: the premises of steps~1 and~2 and the motivated choice of step~4; the items the note marks as its picture, namely that the atoms of spacetime and matter choose $X$, that the four directions of $\mathcal E$ become spacetime, and that pre-spacetime returns where the frame degenerates (\cref{prop:frame} gives the mathematical side); the law of step~7, which \cref{cond:S} states as a condition; the actions for gravity and for the $E_6$ Yang--Mills field, which are chosen rather than derived; the results on a gravity frame in $E_8$ and on matter on a four-dimensional leaf, which depend on constructions and assumptions of Singh's other papers \cite{Singh2025E8,Singh2026pred}; and the tasks the note lists ahead, namely the one law, the emergence of spacetime, three families, and the recovery of quantum theory with its departures. The proposed mass rule $m_u/m_d=4/9$ is a comparison with lattice values, which the note reports as $0.465\pm0.024$ and $0.485\pm0.019$.
+Several items of \cite{Singh2026} are not mathematical statements, and no theorem of this paper settles them: the premises of steps~1 and~2 and the motivated choice of step~4; the items the note marks as its picture, namely that the atoms of spacetime and matter choose $X$, that the four directions of $\mathcal E$ become spacetime, and that pre-spacetime returns where the frame degenerates (\cref{prop:frame} gives the mathematical side); the dynamics behind the law of step~7, whose algebraic content \cref{cond:S} states and \cref{cor:partX}(c) realises; the actions for gravity and for the $E_6$ Yang--Mills field, which are chosen rather than derived; the results on a gravity frame in $E_8$ and on matter on a four-dimensional leaf, which depend on constructions and assumptions of Singh's other papers \cite{Singh2025E8,Singh2026pred}; and the tasks the note lists ahead, namely the one law, the emergence of spacetime, the identification of the three copies of \cref{cor:families} with the observed families, and the recovery of quantum theory with its departures. The proposed mass rule $m_u/m_d=4/9\approx0.444$ is a comparison with lattice values, which the note reports as $0.465\pm0.024$ and $0.485\pm0.019$; the rule lies $0.9$ and $2.1$ standard deviations below them. This comparison is empirical, and its outcome rests on future lattice and experimental values.
 
 \subsection{Further steps of the construction}
 The self-dual form of gravity of Plebański \cite{Plebanski1977} and Ashtekar \cite{Ashtekar1986} yields Einstein's equations with a cosmological constant from an $\su(2)$ connection and a constraint on a triple of 2-forms; in Singh's construction the $\su(2)$ is one chiral half of the connection, which Singh identifies with a factor of $K_{\HH}\cong(\Sp(1)\times\Sp(1))/\pm1$ (\cref{thm:split}); this identification is not proved here. Graviweak unification, which reads gravity as the right-handed partner of the weak force, is due to Nesti and Percacci \cite{NestiPercacci2008}. The theorem of Distler and Garibaldi \cite{DistlerGaribaldi2010} forbids chiral matter when gravity and all matter sit inside $E_8$ itself; Singh's matter lives on a leaf built from split biquaternions \cite{Singh2026}, outside its hypotheses. The charge ratio $1:2:3$ of down quark, up quark and electron arises from octonionic counting \cite{Furey2018}; the corresponding ratio of square roots of masses, $\sqrt{m_u/m_d}=2/3$, is the mass rule discussed in \cref{ssec:physics} \cite{Singh2026,Singh2026pred}.
@@ -1176,7 +1239,7 @@ On the algebraic side, the octonions are surveyed by Baez \cite{Baez2002} and Co
 We have given a complete theory of Levi-Civita deviation on Calabi--Yau manifolds. The variation formula (\cref{thm:variation}) expresses transport around any loop as an ordered exponential of transported curvature and bounds the deviation by the curvature flux, with no convergence condition. On Calabi--Yau manifolds with holonomy in $\SU(n)$ the deviation is complex linear with determinant one and nonpositive real trace (\cref{thm:trace}). Kähler type halves at most the area that the curvature sees and never removes it (\cref{thm:typeKahler}). In complex dimension two, hyperkähler symmetry kills the curvature on the three Kähler forms, and the first-order deviation vanishes only on the kernel of the Weyl operator (\cref{thm:HK}). On the Eguchi--Hanson space every small loop deviates, with norm between $2$ and $4$ times $\varepsilon^2a^4/r^6$ (\cref{thm:EH}). Transport around Killing orbits has the closed form $\exp(-2\pi\nabla\xi)$ (\cref{prop:killing}), and parallel spinors have the chirality pattern of \cref{prop:spinors}.
 
 \subsection{Part II}
-The algebraic statements underlying Singh's parent-geometry programme are theorems; the conjecture of step~6 and the law of step~7 are not proved here. Turns preserving a quaternion split into inner turns and spin-$\tfrac12$ turns of space (\cref{thm:split,cor:spin}). Space and inner directions associate exactly on the quaternion they generate (\cref{thm:locus}), and separation forces either quaternionic matter with inner group $\SU(2)$ or matter of dimension at most two (\cref{thm:S}). The Okubo idempotents form $\CP^2$, whose tangent spaces are coassociative and oriented by the associator, and which carries no Lorentzian metric (\cref{thm:okubo,thm:nolorentz,thm:okubo-orient}). The commutant of the geometric $\SU(3)$ in $E_8$ is $E_6$, and $E_8$ is the smallest simple algebra containing $\mathfrak g_2\oplus\mathfrak f_4$ (\cref{thm:E8E6,thm:smallestE8}). The holonomy groups of K3 and of irreducible Calabi--Yau threefolds are, respectively, Singh's inner turns and the colour group (\cref{thm:K3inner,thm:CY3G2}). In the octonion algebra defined by the chosen idempotent, the frame and any inner direction $b$ associate only on $\R X+\R b$, so the choice of $X$ does not by itself make the brackets stop mattering (\cref{thm:Xsep}).
+The algebraic statements underlying Singh's parent-geometry programme are theorems, including his conjectured step~6 in exact form: space and the inner directions part exactly when the brackets stop mattering on space (\cref{thm:part}). The dynamics behind the law of step~7 is not a mathematical statement. Turns preserving a quaternion split into inner turns and spin-$\tfrac12$ turns of space (\cref{thm:split,cor:spin}). Space and inner directions associate exactly on the quaternion they generate (\cref{thm:locus}), and separation forces either quaternionic matter with inner group $\SU(2)$ or matter of dimension at most two (\cref{thm:S}). The Okubo idempotents form $\CP^2$, whose tangent spaces are coassociative and oriented by the associator, and which carries no Lorentzian metric (\cref{thm:okubo,thm:nolorentz,thm:okubo-orient}). The commutant of the geometric $\SU(3)$ in $E_8$ is $E_6$, and $E_8$ is the smallest simple algebra containing $\mathfrak g_2\oplus\mathfrak f_4$ (\cref{thm:E8E6,thm:smallestE8}). The holonomy groups of K3 and of irreducible Calabi--Yau threefolds are, respectively, Singh's inner turns and the colour group (\cref{thm:K3inner,thm:CY3G2}). In the octonion algebra defined by the chosen idempotent, the directions commuting with $X$ part as space from the four frame directions, which become the inner directions; the frame itself cannot be space (\cref{cor:partX,thm:Xsep}). The $E_6$ commuting with the geometric $\SU(3)$ meets exactly three copies of its $27$ (\cref{cor:families}).
 
 \subsection{Further directions}
 Three directions follow naturally. First, spinor and form transport: \cref{thm:variation} applies to every associated bundle, and the deviation of parallel forms is constrained by \cref{prop:spinors}. Second, the dynamics behind \cref{cond:S}: any action whose critical points satisfy it inherits \cref{thm:S}. Third, a time direction: by \cref{thm:nolorentz} it requires structure beyond the Okubo frame, and the split algebras with a unit of square $+1$ are the natural candidates.
@@ -1222,6 +1285,8 @@ All theorems, propositions, lemmas and corollaries in this paper are proved in t
 \item Okubo: the identities \eqref{eq:symcomp}, idempotency of $3P-I$, the composition property and unit of $\diamond_X$, closure and associativity of $Q_X$, orthogonality $T_X\mathcal E\perp Q_X$, and the associator of orthonormal tangent triples.
 \item $E_8$: enumeration of the $240$ roots, the $72$ roots orthogonal to an $A_2$ (rank $6$), and the $12$ roots of rank $4$ orthogonal to an $A_2$ inside them.
 \item The chosen idempotent: in $(\mathcal P,\diamond_X)$ for $X=\mathrm{diag}(2,-1,-1)$, the dimensions $1$, $1$ and $4$ of $N_X(F_X,\Imag Q_X)$, $N_X(F_X,F_X)$ and $N_X(\Imag Q_X,\Imag Q_X)$, and the dimensions $2$ and $1$ of $N_X(F_X,\{b\})$ and $N_X(F_X,\{b,b'\})$ for random $b,b'$ (\cref{thm:Xsep}).
+\item Parting: for $S=\Imag\HH$ in $\OO$ and $S=\Imag Q_X$ in $(\mathcal P,\diamond_X)$, all three inclusions of \cref{def:part} hold and $\dim N(S,S)=4$; for random spaces and for random three-dimensional subspaces of $F_X$ the first inclusion fails and $\dim N(S,S)=1$ (\cref{thm:part,cor:partX}).
+\item Families: grouping the $240$ roots of $E_8$ by their $A_2$ weights gives the $\su(3)\oplus\mathfrak e_6$ weights of $(3,27)$ and $(\bar3,\overline{27})$, each of the six weights $27$ times (\cref{cor:families}).
 \end{enumerate}
 
 \begin{thebibliography}{99}\small

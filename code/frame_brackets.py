@@ -1,4 +1,4 @@
-"""Check of the theorem "Choosing the idempotent does not separate" (Section 14).
+"""Check of the theorem "The frame cannot be space" (Theorem 14.2).
 In the octonion algebra (P, <>_X) defined by the Okubo idempotent X = diag(2,-1,-1), with frame F = T_X E (the
 off-diagonal block coupling index 0 with indices 1, 2) and quaternion subalgebra Q_X, compute dimensions of
    N(S, I) = { psi : (a <> psi) <> b = a <> (psi <> b) for all a in S, b in I }
