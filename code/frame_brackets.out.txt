@@ -1,0 +1,8 @@
+dim N(F, Im Q_X)          = 1  (expected 1: R X)
+dim N(F, F)               = 1  (expected 1: R X)
+dim N(Im Q_X, Im Q_X)     = 4  (expected 4: Q_X)
+random b #0: dim N(F,{b}) = 2 (expected 2), dim N(F,{b,b'}) = 1 (expected 1), |X, b in kernel residual| = 5.0e-16
+random b #1: dim N(F,{b}) = 2 (expected 2), dim N(F,{b,b'}) = 1 (expected 1), |X, b in kernel residual| = 2.3e-16
+random b #2: dim N(F,{b}) = 2 (expected 2), dim N(F,{b,b'}) = 1 (expected 1), |X, b in kernel residual| = 1.4e-15
+random b #3: dim N(F,{b}) = 2 (expected 2), dim N(F,{b,b'}) = 1 (expected 1), |X, b in kernel residual| = 6.9e-16
+random b #4: dim N(F,{b}) = 2 (expected 2), dim N(F,{b,b'}) = 1 (expected 1), |X, b in kernel residual| = 9.4e-16

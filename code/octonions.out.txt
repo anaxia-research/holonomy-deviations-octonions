@@ -1,0 +1,15 @@
+norm mult err 0.0
+alt err 6.661338147750939e-16 4.440892098500626e-16
+phi aut err 4.440892098500626e-16
+dim N(a,b) for a,b in H: 4
+dim N(a,b) generic: 4
+dim N(ImH, l): 2
+dim N(i, Hl): 2
+dim N(ImH, Hl): 1
+assoc in Hl: H-part 0.0 norm 2.0 <A,u3> 2.0 det -1.0
+assoc in Hl: H-part 0.0 norm 2.0 <A,u3> 2.0 det -1.0
+assoc in Hl: H-part 0.0 norm 2.0 <A,u3> 2.0 det -1.0
+dim N(ImH,{b}) generic b: 2
+dim N(ImH,{b,b2}): 1
+dim N(ImH,{h,b}) h in ImH: 1
+dim N(ImH,{h}): 4
