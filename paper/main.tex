@@ -97,7 +97,7 @@
 \keywords{holonomy deviation; Calabi--Yau manifolds; octonions}
 
 \begin{abstract}
-Levi-Civita transport around a loop deviates from the identity by at most the curvature flux through a spanning disc; on a Calabi--Yau manifold with holonomy in $\SU(n)$ it has complex determinant one, Kähler type never removes the first-order deviation, and on the Eguchi--Hanson space every small loop deviates. We then prove the algebra of T.~P.~Singh's parent geometry for gravity and the gauge forces. Octonionic turns split into spin-$\tfrac12$ turns of space and inner turns. Space and the inner directions part exactly when the brackets stop mattering on space, that is, exactly when space is the imaginary part of a quaternion subalgebra; this is his conjectured step~6 in exact form. For an Okubo idempotent, space is the three directions commuting with it and the four frame directions are the inner directions; no three frame directions can be space. The idempotents form $\CP^2$ with no Lorentzian metric, $E_8$ is the smallest home of the two exceptional derivation algebras, and it contains exactly three copies of the $27$ of the $E_6$ commuting with the geometric $\SU(3)$.
+Levi-Civita transport around a loop deviates from the identity by at most the curvature flux through a spanning disc; on a Calabi--Yau manifold with holonomy in $\SU(n)$ it has complex determinant one, Kähler type never removes the first-order deviation, and on the Eguchi--Hanson space every small loop deviates. We then prove the algebra of T.~P.~Singh's parent geometry for gravity and the gauge forces. Space and the inner directions part exactly when the brackets stop mattering on space, which is his step~6 in exact form, and exactly at the zeros of an associator energy, which gives a law for his step~7. For an Okubo idempotent, space is the three directions commuting with it and the four frame directions are inner. The idempotents form $\CP^2$, whose metric from the algebra solves Einstein's equations with $\Lambda=2$ and admits no Lorentzian form; $E_8$ is the smallest home of the two exceptional derivation algebras, and each of its three copies of the $27$ of $E_6$ contains one Standard Model family.
 \end{abstract}
 
 \maketitle
@@ -120,7 +120,7 @@ The first version of this paper \cite{BhattacharjeeV1} introduced the \emph{devi
 where $\tau_\gamma$ is Levi-Civita transport around a loop $\gamma$, and studied it on Calabi--Yau manifolds of complex dimension one to four. The present version keeps every section of the first one, proves each of its theorems in full, and corrects six of them (see \cref{rem:corrections}). It then adds a second part, which answers the mathematical questions raised by T.~P.~Singh's account of a ``parent geometry'' for gravity and the gauge forces \cite{Singh2026}.
 
 \subsection{Riemann meets Ehresmann}
-Singh's note \cite{Singh2026} starts from the observation that gravity and the gauge forces share one plot. In both, something is carried around a loop by a connection, and the change is curvature. They differ only in glue. Riemann's frames are soldered to spacetime: the arrow points along a direction in which one can walk. Ehresmann's frames are not: a quark's colour also points somewhere, but one cannot walk towards red. Singh asks whether both could descend from one parent, built on the octonions and the exceptional Lie algebras, and lists the steps of the argument with their standing. The steps he labels as proven or as known algebra are mathematical statements, and this paper proves each of them in a precise form. Step~6, his conjecture that space and the inner directions part when the brackets stop mattering, is proved in exact form: they part exactly when the brackets stop mattering on space, and exactly when space is the imaginary part of a quaternion subalgebra (\cref{thm:part}). For the chosen idempotent $X$ the parting space is $\Imag Q_X$, and the four frame directions are its inner directions (\cref{cor:partX}); they can never be space themselves (\cref{thm:Xsep}). The premises of steps~1 and~2, the motivation of step~4 and the dynamics behind the law of step~7 are not mathematical statements; we state the law as a named condition (\cref{cond:S}), prove exactly what follows from it, and show that its algebraic content holds at every idempotent (\cref{cor:partX}(c)).
+Singh's note \cite{Singh2026} starts from the observation that gravity and the gauge forces share one plot. In both, something is carried around a loop by a connection, and the change is curvature. They differ only in glue. Riemann's frames are soldered to spacetime: the arrow points along a direction in which one can walk. Ehresmann's frames are not: a quark's colour also points somewhere, but one cannot walk towards red. Singh asks whether both could descend from one parent, built on the octonions and the exceptional Lie algebras, and lists the steps of the argument with their standing. The steps he labels as proven or as known algebra are mathematical statements, and this paper proves each of them in a precise form. Step~6, his conjecture that space and the inner directions part when the brackets stop mattering, is proved in exact form: they part exactly when the brackets stop mattering on space, and exactly when space is the imaginary part of a quaternion subalgebra (\cref{thm:part}). For the chosen idempotent $X$ the parting space is $\Imag Q_X$, and the four frame directions are its inner directions (\cref{cor:partX}); they can never be space themselves (\cref{thm:Xsep}). The remaining items are physical, and for each we state and prove its mathematical core (\cref{ssec:physics}): the premises force the octonions (\cref{prop:premises}); a law for step~7 is that space minimise the associator energy, whose zeros are exactly the parted spaces (\cref{thm:law}); the metric of the Okubo frame solves Einstein's equations with $\Lambda=2$ and its Levi-Civita connection is Yang--Mills (\cref{thm:actions}); and each of the three copies of the $27$ in $E_8$ contains one Standard Model family (\cref{thm:families}). The proposed mass rule is compared with the FLAG 2024 lattice averages.
 
 Holonomy deviation is the natural meeting point. A Calabi--Yau threefold has holonomy $\SU(3)$, and $\SU(3)$ is exactly the group of octonionic symmetries fixing one imaginary direction (\cref{thm:su3}). A K3 surface has holonomy $\Sp(1)$, and this $\Sp(1)$ is exactly Singh's group of inner turns (\cref{thm:K3inner}). So, after the identifications of \cref{thm:K3inner,thm:CY3G2}, the deviation operators of CY2 and CY3 are the inner (Ehresmann-type) turns and the colour turns of Singh's picture.
 
@@ -149,6 +149,10 @@ For octonions $a,b$ with $1,a,b$ linearly independent, $(a\psi)b=a(\psi b)$ hold
 
 \begin{maintheorem}[Space and inner directions part, \cref{thm:part}]\label{mt:part}
 In an octonion algebra, let space be a three-dimensional subspace $S$ orthogonal to the unit, with the four orthogonal directions as inner directions. Multiplication respects this splitting exactly when the brackets stop mattering on space, and exactly when the unit and $S$ span a quaternion subalgebra; otherwise the brackets stop mattering on space only on the reals.
+\end{maintheorem}
+
+\begin{maintheorem}[The physical items in exact form, \cref{thm:law,thm:actions,thm:families}]\label{mt:phys}
+For orthonormal $a,b,c$ spanning a space $S$, the associator energy $|\ass abc|^2$ equals $4\big(1-\ip{ab}c^2\big)$; it vanishes exactly on the spaces that part from their inner directions, and for an Okubo idempotent $X$ it is $0$ on $\Imag Q_X$ and $4$ on every three frame directions. The metric induced on the Okubo frame by the algebra is $3g_{\mathrm{FS}}$, with $\Ric=2g$, and its Levi-Civita connection is Yang--Mills. Each of the three copies of the $27$ of $\mathfrak e_6$ in $\mathfrak e_8$ contains one $16$ of $\so(10)$ with the hypercharges of one family of quarks and leptons.
 \end{maintheorem}
 
 \begin{maintheorem}[The Okubo frame, \cref{thm:okubo,thm:nolorentz,thm:okubo-orient}]\label{mt:okubo}
@@ -1119,7 +1123,7 @@ Thus Singh's picture that spacetime exists only where the frame is invertible, a
 %======================================================================
 
 \subsection{The argument}
-Singh lists seven steps \cite{Singh2026}. The first two are physical premises: in a purely quantum world there are no points labelled by ordinary numbers, and space and matter are the same stuff with multiplicative sizes. They are not mathematical statements, and we take them as the starting point. \Cref{tab:ledger} records what this paper proves for each of the remaining steps and for the construction that follows them.
+Singh lists seven steps \cite{Singh2026}. The first two are physical premises: in a purely quantum world there are no points labelled by ordinary numbers, and space and matter are the same stuff with multiplicative sizes. They are not mathematical statements; we take them as axioms, and \cref{prop:premises} gives their exact consequence. \Cref{tab:ledger} records what this paper proves for each of the remaining steps and for the construction that follows them.
 
 \begin{table}[h]
 \centering\small
@@ -1132,7 +1136,7 @@ Step in \cite{Singh2026} & Result in this paper\\
 4. Spin needs four more directions & the unit quaternions $S^3\subset\HH\ell$ carry the spin-$\tfrac12$ action (\cref{cor:spin}(b))\\
 5. Turns of space and inner turns side by side & \cref{thm:split,cor:spin}\\
 6. Space and inner directions part when brackets stop mattering & proved in exact form: they part exactly when the brackets stop mattering on space (\cref{thm:part}); for the chosen $X$, space $\Imag Q_X$ parts from the frame (\cref{cor:partX}), and the frame cannot be space (\cref{thm:Xsep})\\
-7. The law & stated as \cref{cond:S}; \cref{thm:S} gives what it forces; it holds at every $X$ with matter $Q_X$ (\cref{cor:partX}(c))\\
+7. The law & in exact form: space minimises the associator energy, whose zeros are the parted spaces (\cref{thm:law}); for matter, \cref{cond:S} and \cref{thm:S}; it holds at every $X$ (\cref{cor:partX}(c))\\
 \midrule
 Okubo idempotents as a Higgs field & \cref{thm:okubo}: they form $\CP^2$\\
 Four directions of change & $\dim\mathcal E=4$ (\cref{thm:okubo})\\
@@ -1140,7 +1144,9 @@ Metric from the algebra & unique up to scale (\cref{thm:nolorentz})\\
 Orientation from the associator & \cref{thm:okubo-orient}\\
 Time direction missing & no Lorentzian metric on $\mathcal E$ (\cref{thm:nolorentz})\\
 Inner space $E_6$ & \cref{thm:E8E6}\\
-Three families & the $27$ of $E_6$ occurs in $\mathfrak e_8$ exactly three times (\cref{cor:families})\\
+Three families & three copies of the $27$ of $E_6$ in $\mathfrak e_8$ (\cref{cor:families}), each with one Standard Model family (\cref{thm:families})\\
+Actions for gravity and Yang--Mills & the frame metric is Einstein with $\Lambda=2$, its Levi-Civita connection Yang--Mills (\cref{thm:actions})\\
+Mass rule $m_u/m_d=4/9$ & FLAG 2024: $0.9\sigma$ and $2.1\sigma$ below the averages (\cref{ssec:physics})\\
 Where spacetime ends & critical set of the frame (\cref{prop:frame})\\
 Two linked algebras point to $E_8$ & \cref{thm:smallestE8}\\
 One algebra is not enough & under \cref{cond:S}: \cref{thm:S}(b),(c)\\
@@ -1208,8 +1214,75 @@ Let $X\in\mathcal E$ and work in $(\mathcal P,\diamond_X)$.
 
 So the choice of $X$ does make space and the inner directions part, and it decides which is which: space is the three directions commuting with $X$, and the four directions in which $X$ can change are the inner directions. The algebraic content of the law of step~7 then holds at every point of $\mathcal E$; the dynamics that selects it is not a mathematical statement. The inner space $E_6$ of \cref{thm:E8E6} lies outside that algebra, and brackets between it and the frame are not defined there. A numerical check is in the supplementary file \texttt{frame\_brackets.py}.
 
-\subsection{What the note leaves to physics}\label{ssec:physics}
-Several items of \cite{Singh2026} are not mathematical statements, and no theorem of this paper settles them: the premises of steps~1 and~2 and the motivated choice of step~4; the items the note marks as its picture, namely that the atoms of spacetime and matter choose $X$, that the four directions of $\mathcal E$ become spacetime, and that pre-spacetime returns where the frame degenerates (\cref{prop:frame} gives the mathematical side); the dynamics behind the law of step~7, whose algebraic content \cref{cond:S} states and \cref{cor:partX}(c) realises; the actions for gravity and for the $E_6$ Yang--Mills field, which are chosen rather than derived; the results on a gravity frame in $E_8$ and on matter on a four-dimensional leaf, which depend on constructions and assumptions of Singh's other papers \cite{Singh2025E8,Singh2026pred}; and the tasks the note lists ahead, namely the one law, the emergence of spacetime, the identification of the three copies of \cref{cor:families} with the observed families, and the recovery of quantum theory with its departures. The proposed mass rule $m_u/m_d=4/9\approx0.444$ is a comparison with lattice values, which the note reports as $0.465\pm0.024$ and $0.485\pm0.019$; the rule lies $0.9$ and $2.1$ standard deviations below them. This comparison is empirical, and its outcome rests on future lattice and experimental values.
+\subsection{The physical items in exact form}\label{ssec:physics}
+The remaining items of \cite{Singh2026} are physical: the premises, the law of step~7, the actions for gravity and for the gauge field, the three families, the mass rule and the recovery of quantum theory. Each of the first four has a mathematical core, which we state and prove; the last two are questions about nature, recorded at the end.
+
+\begin{proposition}[The premises]\label{prop:premises}
+Read the premises of steps~1 and~2 as saying that the coordinates of space and matter form a composition algebra (sizes multiply) that is not commutative (they are not ordinary numbers). Then the algebra is $\HH$ or $\OO$. If, as in step~4, it must hold the three directions of space and four further directions for spin besides the unit, it is $\OO$.
+\end{proposition}
+
+\begin{proof}
+By \cref{thm:hurwitz} the algebra is $\R$, $\C$, $\HH$ or $\OO$, and the first two are commutative. The quaternions have dimension $4<1+3+4$, so only $\OO$ remains.
+\end{proof}
+
+Singh's step~7 asks for one law that makes space and the inner directions part. The following energy does this. For a space $S$ (\cref{def:part}) with orthonormal basis $a,b,c$ put
+\[
+\mathcal E(S)=|\ass abc|^2,\qquad \phi(S)=\ip{ab}c .
+\]
+The associator is trilinear and alternating, so it depends only on $a\wedge b\wedge c$, which another orthonormal basis changes at most by a sign; hence $\mathcal E(S)$ and $\phi(S)^2$ depend only on $S$.
+
+\begin{theorem}[A law for step~7]\label{thm:law}
+Let $S$ be a space in an octonion algebra with unit $e$.
+\begin{enumerate}[label=(\alph*)]
+\item $\mathcal E(S)=4\big(1-\phi(S)^2\big)$, so $0\le\mathcal E(S)\le4$.
+\item $\mathcal E(S)=0$ exactly when space and the inner directions part (\cref{thm:part}). The minimising spaces are the imaginary parts of the quaternion subalgebras, a single orbit $G_2/\SO(4)$ of dimension $8$.
+\item In $(\mathcal P,\diamond_X)$ for $X\in\mathcal E$, $\mathcal E(\Imag Q_X)=0$, and $\mathcal E(S)=4$, the largest value, for every three-dimensional $S\subset F_X$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(a) Let $a,b,c$ be an orthonormal basis of $S$. Since $a,b\perp e$ are orthonormal, $ab$ is a unit orthogonal to $e$, $a$ and $b$: by \cref{lem:comp}(c), $\ip{ab}e=\ip b{\bar a}=0$, $\ip{ab}a=\ip b{\bar aa}=\ip be=0$ and $\ip{ab}b=\ip a{b\bar b}=0$. So $\HH'=\HH(a,b)$ has orthonormal basis $e,a,b,ab$, and $c=\lambda\,ab+c'$ with $\lambda=\phi(S)$ and $c'\perp\HH'$. The term $\lambda\,\ass ab{ab}$ vanishes by Artin's theorem. Write $c'=k\ell'$ with $\ell'\perp\HH'$ a unit and $k\in\HH'$, $|k|=|c'|$. The proof of \cref{thm:locus} gives $\ass a{k\ell'}b=-k[a,b]\ell'$, so, the associator being alternating, $\ass ab{c'}=k[a,b]\ell'$, where $[a,b]=ab-ba=2ab$ because orthogonal imaginary units anticommute. The norm is multiplicative, so $|\ass abc|=2|k|=2|c'|$, and $|c'|^2=1-\lambda^2$.
+
+(b) By (a), $\mathcal E(S)=0$ exactly when $c'=0$, that is, when $S=\mathrm{span}(a,b,ab)=\Imag\HH(a,b)$, which by \cref{thm:part} is exactly when space and the inner directions part. The group $G_2$ acts transitively on quaternion subalgebras \cite{HarveyLawson1982,Baez2002}, with stabiliser $K_{\HH}\cong\SO(4)$ (\cref{thm:split}), so the minimising spaces form $G_2/\SO(4)$, of dimension $14-6=8$.
+
+(c) $\Imag Q_X$ parts from $F_X$ (\cref{cor:partX}), so its energy is $0$ by (b). For orthonormal $a,b,c\in S\subset F_X$, $a\diamond_Xb\in F_X\diamond_XF_X\subseteq Q_X$, which is orthogonal to $c$; so $\phi(S)=0$ and $\mathcal E(S)=4$.
+\end{proof}
+
+So the law \emph{space minimises the associator energy} makes space and the inner directions part, and does nothing else: its ground states are exactly the parted configurations of step~6. For the chosen idempotent, the three directions commuting with $X$ form a ground state and every three of the four frame directions have the highest energy. For matter, \cref{cond:S} and \cref{thm:S} state what the law forces.
+
+For the actions, the metric that the algebra puts on the Okubo frame is $g_{\mathcal E}(\dot X,\dot X)=\tfrac16\tr(\dot X^2)$, the restriction of the Okubo norm. Write $g_{\mathrm{FS}}$ for the Fubini--Study metric of holomorphic sectional curvature $4$, the quotient of the unit sphere $S^5\subset\C^3$.
+
+\begin{theorem}[The actions]\label{thm:actions}
+\begin{enumerate}[label=(\alph*)]
+\item $g_{\mathcal E}=3g_{\mathrm{FS}}$ and $\Ric(g_{\mathcal E})=2g_{\mathcal E}$. So $g_{\mathcal E}$ solves Einstein's equations $\Ric-\tfrac12Rg+\Lambda g=0$ with $\Lambda=2$, in units with $N(X)=1$, and is a critical point of the Einstein--Hilbert action $\int(R-2\Lambda)\,d\mathrm{vol}$. Every $\SU(3)$-invariant metric on $\mathcal E$ is Einstein with positive constant.
+\item The Levi-Civita connection of $g_{\mathcal E}$ is a Yang--Mills connection.
+\item Every $\SU(3)$-invariant connection on the product bundle $\mathcal E\times E_6$, with $\SU(3)$ acting trivially on $E_6$ as in \cref{thm:E8E6}, is the product connection; so the frame singles out no nonzero $E_6$ gauge field.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(a) Write $X=3P-I$ with $P=vv^*$, $|v|=1$. A tangent vector is $\dot P=wv^*+vw^*$ with $w\perp v$, and $\tr(\dot P^2)=2|w|^2$, while $g_{\mathrm{FS}}(\dot P,\dot P)=|w|^2$, since $S^5\to\CP^2$ is a Riemannian submersion with horizontal space $v^\perp$. Hence $g_{\mathcal E}=\tfrac16\tr(9\dot P^2)=3|w|^2=3g_{\mathrm{FS}}$. The Fubini--Study metric satisfies $\Ric(g_{\mathrm{FS}})=6g_{\mathrm{FS}}$ \cite{Besse1987}, and the Ricci tensor does not change when the metric is scaled, so $\Ric(g_{\mathcal E})=6g_{\mathrm{FS}}=2g_{\mathcal E}$. In dimension four $\Ric=\Lambda g$ gives $R=4\Lambda$ and $\Ric-\tfrac12Rg+\Lambda g=0$; the Euler--Lagrange equation of $\int(R-2\Lambda)\,d\mathrm{vol}$ is exactly this equation \cite{Besse1987}. By \cref{thm:nolorentz} every invariant metric is $cg_{\mathrm{FS}}$, with $\Ric=(6/c)\,cg_{\mathrm{FS}}$.
+(b) Contracting the second Bianchi identity once expresses $\delta^\nabla R$, the Yang--Mills operator applied to the curvature, through $(\nabla_U\Ric)(V)-(\nabla_V\Ric)(U)$ \cite{Besse1987}. For an Einstein metric $\nabla\Ric=0$, so $\delta^\nabla R=0$; together with $d^\nabla R=0$ this says that the Levi-Civita connection is Yang--Mills.
+(c) $\mathcal E=\SU(3)/\mathrm U(2)$. By Wang's theorem \cite{KobayashiNomizu1963}, invariant connections on the product bundle correspond to $\mathrm U(2)$-equivariant linear maps from the isotropy representation $T_X\mathcal E\cong\C^2$ to $\mathfrak e_6$, on which $\mathrm U(2)$ acts trivially. The centre of $\mathrm U(2)$ acts on $\C^2$ by nontrivial scalars, so the isotropy representation has no trivial summand and the only such map is zero, which gives the product connection.
+\end{proof}
+
+The gravitational action is therefore not derived from the algebra, but the geometry the algebra produces is a solution of it, with positive cosmological constant and in Riemannian signature (\cref{thm:nolorentz}); the $E_6$ action needs data beyond the frame.
+
+\begin{theorem}[One family in each copy]\label{thm:families}
+Under $\mathfrak e_6\supset\so(10)\oplus\mathfrak u(1)\supset\su(5)\oplus\mathfrak u(1)^2\supset\su(3)\oplus\su(2)\oplus\mathfrak u(1)_Y\oplus\mathfrak u(1)^2$,
+\[
+\mathbf{27}=\mathbf{16}\oplus\mathbf{10}\oplus\mathbf1,\qquad \mathbf{16}=(3,2)_{\frac16}\oplus(\bar3,1)_{-\frac23}\oplus(\bar3,1)_{\frac13}\oplus(1,2)_{-\frac12}\oplus(1,1)_{1}\oplus(1,1)_{0}.
+\]
+Hence $(3,27)$, in the complexification of $\mathfrak e_8$, contains exactly three copies of the $\mathbf{16}$, each carrying exactly the colour, weak isospin and hypercharge of one family of quarks and leptons with a right-handed neutrino, and the geometric $\SU(3)$ rotates the three copies into one another.
+\end{theorem}
+
+\begin{proof}
+The two branchings are the standard ones \cite{Slansky1981}. The count of copies is \cref{cor:families}, and the geometric $\su(3)$ acts on the multiplicity space $\C^3$. The computation of \cref{app:computations} checks both branchings from the roots of $E_8$.
+\end{proof}
+
+Within $\mathfrak e_8$ each $\mathbf{27}$ is accompanied by its conjugate (\cref{cor:families}), so there the three families are not chiral; this is the obstruction of Distler and Garibaldi \cite{DistlerGaribaldi2010}, which Singh's construction addresses by placing matter on a leaf built from split biquaternions, outside the hypotheses of that theorem (next subsection).
+
+Two items are questions about nature, and no theorem settles them. The mass rule $m_u/m_d=4/9\approx0.444$ is a prediction: the FLAG 2024 averages are $0.465(24)$ for $N_f=2+1+1$ and $0.485(19)$ for $N_f=2+1$ \cite{FLAG2024}, so the rule lies $0.9$ and $2.1$ standard deviations below them, and future lattice values will decide it. The recovery of quantum theory, with its departures, from Singh's trace dynamics \cite{Adler2004} is a programme of physics. The items the note marks as its picture have their mathematical side in \cref{prop:frame,cor:partX}.
 
 \subsection{Further steps of the construction}
 The self-dual form of gravity of Plebański \cite{Plebanski1977} and Ashtekar \cite{Ashtekar1986} yields Einstein's equations with a cosmological constant from an $\su(2)$ connection and a constraint on a triple of 2-forms; in Singh's construction the $\su(2)$ is one chiral half of the connection, which Singh identifies with a factor of $K_{\HH}\cong(\Sp(1)\times\Sp(1))/\pm1$ (\cref{thm:split}); this identification is not proved here. Graviweak unification, which reads gravity as the right-handed partner of the weak force, is due to Nesti and Percacci \cite{NestiPercacci2008}. The theorem of Distler and Garibaldi \cite{DistlerGaribaldi2010} forbids chiral matter when gravity and all matter sit inside $E_8$ itself; Singh's matter lives on a leaf built from split biquaternions \cite{Singh2026}, outside its hypotheses. The charge ratio $1:2:3$ of down quark, up quark and electron arises from octonionic counting \cite{Furey2018}; the corresponding ratio of square roots of masses, $\sqrt{m_u/m_d}=2/3$, is the mass rule discussed in \cref{ssec:physics} \cite{Singh2026,Singh2026pred}.
@@ -1239,10 +1312,10 @@ On the algebraic side, the octonions are surveyed by Baez \cite{Baez2002} and Co
 We have given a complete theory of Levi-Civita deviation on Calabi--Yau manifolds. The variation formula (\cref{thm:variation}) expresses transport around any loop as an ordered exponential of transported curvature and bounds the deviation by the curvature flux, with no convergence condition. On Calabi--Yau manifolds with holonomy in $\SU(n)$ the deviation is complex linear with determinant one and nonpositive real trace (\cref{thm:trace}). Kähler type halves at most the area that the curvature sees and never removes it (\cref{thm:typeKahler}). In complex dimension two, hyperkähler symmetry kills the curvature on the three Kähler forms, and the first-order deviation vanishes only on the kernel of the Weyl operator (\cref{thm:HK}). On the Eguchi--Hanson space every small loop deviates, with norm between $2$ and $4$ times $\varepsilon^2a^4/r^6$ (\cref{thm:EH}). Transport around Killing orbits has the closed form $\exp(-2\pi\nabla\xi)$ (\cref{prop:killing}), and parallel spinors have the chirality pattern of \cref{prop:spinors}.
 
 \subsection{Part II}
-The algebraic statements underlying Singh's parent-geometry programme are theorems, including his conjectured step~6 in exact form: space and the inner directions part exactly when the brackets stop mattering on space (\cref{thm:part}). The dynamics behind the law of step~7 is not a mathematical statement. Turns preserving a quaternion split into inner turns and spin-$\tfrac12$ turns of space (\cref{thm:split,cor:spin}). Space and inner directions associate exactly on the quaternion they generate (\cref{thm:locus}), and separation forces either quaternionic matter with inner group $\SU(2)$ or matter of dimension at most two (\cref{thm:S}). The Okubo idempotents form $\CP^2$, whose tangent spaces are coassociative and oriented by the associator, and which carries no Lorentzian metric (\cref{thm:okubo,thm:nolorentz,thm:okubo-orient}). The commutant of the geometric $\SU(3)$ in $E_8$ is $E_6$, and $E_8$ is the smallest simple algebra containing $\mathfrak g_2\oplus\mathfrak f_4$ (\cref{thm:E8E6,thm:smallestE8}). The holonomy groups of K3 and of irreducible Calabi--Yau threefolds are, respectively, Singh's inner turns and the colour group (\cref{thm:K3inner,thm:CY3G2}). In the octonion algebra defined by the chosen idempotent, the directions commuting with $X$ part as space from the four frame directions, which become the inner directions; the frame itself cannot be space (\cref{cor:partX,thm:Xsep}). The $E_6$ commuting with the geometric $\SU(3)$ meets exactly three copies of its $27$ (\cref{cor:families}).
+The algebraic statements underlying Singh's parent-geometry programme are theorems, including his conjectured step~6 in exact form: space and the inner directions part exactly when the brackets stop mattering on space (\cref{thm:part}). Its physical items have exact form: the premises force the octonions (\cref{prop:premises}), the law of step~7 is the minimum of the associator energy (\cref{thm:law}), the frame metric is Einstein with $\Lambda=2$ and its Levi-Civita connection is Yang--Mills (\cref{thm:actions}), and each of the three copies of the $27$ holds one Standard Model family (\cref{thm:families}). Turns preserving a quaternion split into inner turns and spin-$\tfrac12$ turns of space (\cref{thm:split,cor:spin}). Space and inner directions associate exactly on the quaternion they generate (\cref{thm:locus}), and separation forces either quaternionic matter with inner group $\SU(2)$ or matter of dimension at most two (\cref{thm:S}). The Okubo idempotents form $\CP^2$, whose tangent spaces are coassociative and oriented by the associator, and which carries no Lorentzian metric (\cref{thm:okubo,thm:nolorentz,thm:okubo-orient}). The commutant of the geometric $\SU(3)$ in $E_8$ is $E_6$, and $E_8$ is the smallest simple algebra containing $\mathfrak g_2\oplus\mathfrak f_4$ (\cref{thm:E8E6,thm:smallestE8}). The holonomy groups of K3 and of irreducible Calabi--Yau threefolds are, respectively, Singh's inner turns and the colour group (\cref{thm:K3inner,thm:CY3G2}). In the octonion algebra defined by the chosen idempotent, the directions commuting with $X$ part as space from the four frame directions, which become the inner directions; the frame itself cannot be space (\cref{cor:partX,thm:Xsep}). The $E_6$ commuting with the geometric $\SU(3)$ meets exactly three copies of its $27$ (\cref{cor:families}).
 
 \subsection{Further directions}
-Three directions follow naturally. First, spinor and form transport: \cref{thm:variation} applies to every associated bundle, and the deviation of parallel forms is constrained by \cref{prop:spinors}. Second, the dynamics behind \cref{cond:S}: any action whose critical points satisfy it inherits \cref{thm:S}. Third, a time direction: by \cref{thm:nolorentz} it requires structure beyond the Okubo frame, and the split algebras with a unit of square $+1$ are the natural candidates.
+Three directions follow naturally. First, spinor and form transport: \cref{thm:variation} applies to every associated bundle, and the deviation of parallel forms is constrained by \cref{prop:spinors}. Second, the dynamics behind \cref{cond:S}: the gradient flow of the associator energy of \cref{thm:law}, and any action whose critical points satisfy the condition, inherit \cref{thm:S}. Third, a time direction: by \cref{thm:nolorentz} it requires structure beyond the Okubo frame, and the split algebras with a unit of square $+1$ are the natural candidates.
 
 \section*{Declarations}
 \noindent\textbf{Funding.} None.\par
@@ -1287,6 +1360,7 @@ All theorems, propositions, lemmas and corollaries in this paper are proved in t
 \item The chosen idempotent: in $(\mathcal P,\diamond_X)$ for $X=\mathrm{diag}(2,-1,-1)$, the dimensions $1$, $1$ and $4$ of $N_X(F_X,\Imag Q_X)$, $N_X(F_X,F_X)$ and $N_X(\Imag Q_X,\Imag Q_X)$, and the dimensions $2$ and $1$ of $N_X(F_X,\{b\})$ and $N_X(F_X,\{b,b'\})$ for random $b,b'$ (\cref{thm:Xsep}).
 \item Parting: for $S=\Imag\HH$ in $\OO$ and $S=\Imag Q_X$ in $(\mathcal P,\diamond_X)$, all three inclusions of \cref{def:part} hold and $\dim N(S,S)=4$; for random spaces and for random three-dimensional subspaces of $F_X$ the first inclusion fails and $\dim N(S,S)=1$ (\cref{thm:part,cor:partX}).
 \item Families: grouping the $240$ roots of $E_8$ by their $A_2$ weights gives the $\su(3)\oplus\mathfrak e_6$ weights of $(3,27)$ and $(\bar3,\overline{27})$, each of the six weights $27$ times (\cref{cor:families}).
+\item Physical items: $|\ass abc|^2=4(1-\ip{ab}c^2)$ for $2000$ random orthonormal triples (error below $10^{-14}$, \cref{thm:law}); $g_{\mathcal E}=3g_{\mathrm{FS}}$ symbolically and $\Ric=2g_{\mathcal E}$ at a rational point (\cref{thm:actions}); from the roots of $E_8$, the splitting $27=1+10+16$, the splitting $16=1+5+10$ under $\su(5)$, and the hypercharges $\tfrac16$ (six times), $-\tfrac23$, $\tfrac13$ (three times each), $-\tfrac12$ (twice), $1$ and $0$ of the $16$ (\cref{thm:families}).
 \end{enumerate}
 
 \begin{thebibliography}{99}\small
@@ -1348,6 +1422,8 @@ All theorems, propositions, lemmas and corollaries in this paper are proved in t
 \bibitem{EguchiHanson1978} T.~Eguchi and A.~J.~Hanson, Asymptotically flat self-dual solutions to Euclidean gravity, \emph{Phys. Lett. B} \textbf{74} (1978), 249--251. \doi{10.1016/0370-2693(78)90566-X}
 
 \bibitem{ElduqueMyung1993} A.~Elduque and H.~C.~Myung, On flexible composition algebras, \emph{Comm. Algebra} \textbf{21} (1993), 2481--2505. \doi{10.1080/00927879308824688}
+
+\bibitem{FLAG2024} Y.~Aoki et al.\ (Flavour Lattice Averaging Group), FLAG review 2024, \emph{Phys. Rev. D} \textbf{113} (2026), 014508; arXiv:2411.04268. \doi{10.1103/nfzp-p5dn}
 
 \bibitem{Freudenthal1964} H.~Freudenthal, Lie groups in the foundations of geometry, \emph{Adv. Math.} \textbf{1} (1964), 145--190. \doi{10.1016/0001-8708(65)90038-1}
 
