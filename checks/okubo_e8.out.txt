@@ -1,6 +1,0 @@
-idempotent err 2.0358293740687926e-15
-Okubo composition err 1.7763568394002505e-15
-E8 roots 240
-roots orthogonal to A2 in E8: 72 -> centralizer dim 78
-rank 6
-centralizer of A2 in E6: roots 12 rank 4 dim 16
