@@ -13,7 +13,7 @@ q=sp.sqrt(f)/r; c3=sp.sqrt(f)/r+r*sp.diff(f,r)/(2*sp.sqrt(f)); c12=(2-f)/(r*sp.s
 W={}
 def setw(A,B,coef,k):
     W[(A,B)]=[coef*x for x in e[k]]; W[(B,A)]=[-coef*x for x in e[k]]
-setw(1,0,q,1); setw(2,0,q,2); setw(3,0,c3,3); setw(2,3,q,1); setw(3,1,q,2); setw(1,2,c12,3)
+c3=(2-f)/(r*sp.sqrt(f)); setw(1,0,q,1); setw(2,0,q,2); setw(3,0,c3,3); setw(3,2,q,1); setw(1,3,q,2); setw(2,1,c12,3)
 for A in range(4): W[(A,A)]=[0]*4
 ok=True
 for A in range(4):
